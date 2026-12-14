@@ -1,0 +1,1583 @@
+<!doctype html><html data-wf-page="65e02e1378aeac8c4c4d9bc3" data-wf-site="63f38a8c92397a024fcb9ae8" data-ix2-idle-sleep lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Retirement Planning Web App Design for WealthTrace — Halo Lab</title>
+  <meta name="description" content="Explore the retirement planning web app design for WealthTrace, making complex financial data and projections clearer and easier to navigate.">
+  <meta property="og:title" content="Retirement Planning Web App Design for WealthTrace — Halo Lab">
+  <meta property="og:description" content="Explore the retirement planning web app design for WealthTrace, making complex financial data and projections clearer and easier to navigate.">
+  <meta content="https://www.halo-lab.com/images/og/wealthtrace-card.jpg" property="og:image">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Retirement Planning Web App Design for WealthTrace — Halo Lab">
+  <meta name="twitter:description" content="Explore the retirement planning web app design for WealthTrace, making complex financial data and projections clearer and easier to navigate.">
+  <meta content="https://www.halo-lab.com/images/og/wealthtrace-card.jpg" name="twitter:image">
+  <meta name="robots" content="index, follow">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="live/css/normalize.css" rel="stylesheet" type="text/css"><link href="live/css/components.css" rel="stylesheet" type="text/css"><link href="live/css/halo-lab.css" rel="stylesheet" type="text/css"><link href="live/css/global-styles.css" rel="stylesheet" type="text/css"><link rel="stylesheet" href="live/js/vendor/swiper-8.4.7/swiper-bundle.min.css"><link rel="stylesheet" href="live/js/vendor/remodal-1.1.1/remodal.min.css"><link rel="stylesheet" href="live/js/vendor/remodal-1.1.1/remodal-default-theme.min.css"><link rel="stylesheet" href="live/js/vendor/intl-tel-input-20.3.0/css/intlTelInput.css"><link href="live/css/global/main.css" rel="stylesheet" type="text/css"><link href="live/js/vendor/lenis-1.3.26/lenis.css" rel="stylesheet" type="text/css"><link href="live/css/templates/project.css" rel="stylesheet" type="text/css"><link href="live/css/templates/project-ordinary.css" rel="stylesheet" type="text/css"><link href="live/css/templates/project-new.css" rel="stylesheet" type="text/css"><link href="live/css/final-cta-styles.css" rel="stylesheet" type="text/css"><link rel="stylesheet" href="live/js/vendor/splide-4.1.4/splide.min.css"><link rel="stylesheet" href="styles.css"></head><body>
+  <div class="page-wrapper">
+    
+
+
+<header id="original-header" data-anim-trigger="load" class="header is-header-hide">
+      <div data-header-absolute="" class="section mod--header is-header-absolute">
+        <div class="header__banners"></div>
+        <div data-anim-delay="" class="container mod--header">
+          <div class="columns mod--header">
+            <div class="columns__col mod--header is-1">
+              <a href="https://www.halo-lab.com/" class="logo-link w-inline-block"><img src="live/images/logo.svg" loading="eager" width="Auto" height="Auto" alt="" decoding="async" class="logo"></a>
+            </div>
+            <div class="columns__col mod--header is-2 hide-tablet">
+              <nav data-anim-delay="" class="header__nav anim">
+                <div data-menu-open="" data-hover="" class="header__nav-link mod--dropdown">
+                  <div class="button__txt">services</div>
+                  <div class="header__nav-arrow w-embed"><svg width="100%" height="100%" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4 6L8 10L12 6" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></div>
+                </div>
+                <div data-menu-open="industries" data-hover="" class="header__nav-link mod--dropdown">
+                  <div class="button__txt">Industries</div>
+                  <div class="header__nav-arrow w-embed"><svg width="100%" height="100%" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4 6L8 10L12 6" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></div>
+                </div>
+                <a data-hover="" href="https://www.halo-lab.com/projects" class="header__nav-link w-inline-block">
+                  <div data-button-text="" class="button__txt">projects</div>
+                </a>
+                <a data-hover="" href="https://www.halo-lab.com/services/dedicated-team" class="header__nav-link w-inline-block hide">
+                  <div data-button-text="" class="button__txt">Dedicated team</div>
+                </a>
+                <div data-hover="true" data-delay="0" class="w-dropdown">
+                  <div data-hover="" class="header__nav-link mod--dropdown w-dropdown-toggle">
+                    <div data-button-text="" class="button__txt">Studio</div>
+                    <div data-dropdown-arrow="" class="header__nav-arrow w-embed"><svg width="100%" height="100%" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 6L8 10L12 6" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg></div>
+                  </div>
+                  <nav class="header-dropdown__list w-dropdown-list">
+                    <div class="header-dropdown__content">
+                      <a href="https://www.halo-lab.com/about-us" class="menu__link resources-menu__link w-inline-block"><span class="menu-link__text-wrap"><svg class="menu__link-ico" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g id="server-02"><path id="Vector" d="M11.6213 2.76274C11.7633 2.44712 12.2367 2.44712 12.3787 2.76274C14.1146 6.73948 17.2865 9.89563 21.2633 11.6315C21.5789 11.7735 21.5789 12.247 21.2633 12.389C17.2865 14.1091 14.1146 17.281 12.3787 21.2578C12.2367 21.5734 11.7633 21.5734 11.6213 21.2578C9.88538 17.281 6.71346 14.1249 2.73671 12.389C2.4211 12.247 2.4211 11.7735 2.73671 11.6315C6.71346 9.91141 9.88538 6.73948 11.6213 2.76274Z" stroke-width="2" stroke="currentColor"/></g></svg><span>About us</span></span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                      
+<a data-hover="prevent-responsive" href="https://www.halo-lab.com/blog" class="menu__link resources-menu__link w-inline-block">
+  <span class="menu-link__text-wrap">
+
+<svg data-resource-icon="blog" class="menu__link-ico" width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M11.7242 20.2286V5.4172M11.7242 20.2286L10.2667 18.7712C9.44366 17.9481 8.32791 17.4858 7.16399 17.4858H3.49463C2.88869 17.4858 2.39844 16.9946 2.39844 16.3886V4.86863C2.39844 4.26269 2.88964 3.77148 3.49558 3.77148H7.71206C8.87598 3.77148 9.99223 4.23385 10.8152 5.05687L11.7242 5.96577L12.6331 5.05687C13.4561 4.23385 14.5723 3.77148 15.7362 3.77148H20.5013C21.1072 3.77148 21.5984 4.26269 21.5984 4.86863V16.3886C21.5984 16.9946 21.1072 17.4858 20.5013 17.4858H16.2848C15.1209 17.4858 14.0046 17.9481 13.1816 18.7712L11.7242 20.2286Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+<span>Our blog</span></span>
+  
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+</a>
+
+                      
+<a data-hover="prevent-responsive" href="https://www.halo-lab.com/pricing" class="menu__link resources-menu__link w-inline-block">
+  <span class="menu-link__text-wrap">
+
+<svg data-resource-icon="pricing" class="menu__link-ico" width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M9.55547 21.5574H4.75546C3.42997 21.5574 2.35546 20.4828 2.35547 19.1574L2.35556 4.75741C2.35557 3.43193 3.43008 2.35742 4.75556 2.35742H15.5558C16.8813 2.35742 17.9558 3.43194 17.9558 4.75742V9.55742M6.55584 7.15742H13.7558M6.55584 10.7574H13.7558M6.55584 14.3574H10.1558M13.1557 18.2484L18.2468 13.1573L21.6409 16.5514L16.5498 21.6426H13.1557V18.2484Z" stroke="currentColor" stroke-width="2"></path>
+</svg>
+
+<span>Calculator</span></span>
+  
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+</a>
+
+                      
+<a data-hover="prevent-responsive" href="https://www.halo-lab.com/opensource" class="menu__link resources-menu__link w-inline-block">
+  <span class="menu-link__text-wrap">
+
+<svg data-resource-icon="open-source" class="menu__link-ico" width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M21.5984 6.6C21.5984 8.58823 17.3004 10.2 11.9984 10.2C6.6965 10.2 2.39844 8.58823 2.39844 6.6M21.5984 6.6C21.5984 4.61177 17.3004 3 11.9984 3C6.6965 3 2.39844 4.61177 2.39844 6.6M21.5984 6.6V17.4C21.5984 19.3882 17.3004 21 11.9984 21C6.6965 21 2.39844 19.3882 2.39844 17.4V6.6M21.5984 12C21.5984 13.9882 17.3004 15.6 11.9984 15.6C6.6965 15.6 2.39844 13.9882 2.39844 12" stroke="currentColor" stroke-width="2"></path>
+</svg>
+
+<span>Open source</span></span>
+  
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+</a>
+
+                    </div>
+                  </nav>
+                </div>
+              </nav>
+            </div>
+            <div class="columns__col mod--header is-3">
+              <a data-hover="" href="https://www.halo-lab.com/contacts" class="button mod--header w-inline-block">
+                <span class="button__glow-ring" aria-hidden="true"></span><span class="button__glow-halo" aria-hidden="true"></span>
+                <div data-button-text="" class="button__txt mod--offset">Contact us</div>
+                <div data-hover-elem="" class="button__icons hide-mobile-portrait">
+                  <div data-hover-elem="" data-is-ix2-target="1" class="button__icon-lottie" data-w-id="e6307cba-5df9-9ee4-09f5-b7ff083f32ac" data-animation-type="lottie" data-src="../../documents/icon-pen.json" data-loop="1" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="1.5166666666666666" data-duration="0" data-loading="eager" data-ix2-initial-state="0"></div>
+                  <div data-hover-elem="" class="button__bg bg-color-white"></div>
+                </div>
+              </a>
+              <link rel="prefetch" href="https://www.halo-lab.com/contacts">
+              <div data-menu-open="" class="burger-wrap">
+                <img src="live/images/navigation-equals-mobile.svg" width="20" height="20" alt="" aria-hidden="true" class="header__default-icon">
+                <svg class="burger" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path data-anim="" class="burger__line is-1 anim" d="M21.5984 16.8002H2.39844" stroke="white" stroke-width="2"/>
+                  <path data-anim="" class="burger__line is-2 anim" d="M21.5984 7.2002H2.39844" stroke="white" stroke-width="2"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-header-fixed="" class="section mod--header is-header-fixed">
+        <div class="container mod--header is-header-fixed">
+          <div class="columns mod--header">
+            <div class="columns__col mod--header is-1">
+              <a href="https://www.halo-lab.com/" class="logo-link w-inline-block"><img src="live/images/logo.svg" loading="eager" width="Auto" height="Auto" alt="" decoding="async" class="logo"></a>
+            </div>
+            <div class="columns__col mod--header is-2 hide-tablet">
+              <nav data-anim-delay="" class="header__nav anim">
+                <div data-menu-open="" data-hover="" class="header__nav-link mod--dropdown">
+                  <div class="button__txt">services</div>
+                  <div class="header__nav-arrow w-embed"><svg width="100%" height="100%" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4 6L8 10L12 6" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></div>
+                </div>
+                <div data-menu-open="industries" data-hover="" class="header__nav-link mod--dropdown">
+                  <div class="button__txt">Industries</div>
+                  <div class="header__nav-arrow w-embed"><svg width="100%" height="100%" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4 6L8 10L12 6" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></div>
+                </div>
+                <a data-hover="" href="https://www.halo-lab.com/projects" class="header__nav-link w-inline-block">
+                  <div data-button-text="" class="button__txt">projects</div>
+                </a>
+                <a data-hover="" href="https://www.halo-lab.com/services/dedicated-team" class="header__nav-link w-inline-block hide">
+                  <div data-button-text="" class="button__txt">Dedicated team</div>
+                </a>
+                <div data-hover="true" data-delay="0" class="w-dropdown">
+                  <div data-hover="" class="header__nav-link mod--dropdown w-dropdown-toggle">
+                    <div data-button-text="" class="button__txt">Studio</div>
+                    <div data-dropdown-arrow="" class="header__nav-arrow w-embed"><svg width="100%" height="100%" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 6L8 10L12 6" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg></div>
+                  </div>
+                  <nav class="header-dropdown__list w-dropdown-list">
+                    <div class="header-dropdown__content">
+                      <a href="https://www.halo-lab.com/about-us" class="menu__link resources-menu__link w-inline-block"><span class="menu-link__text-wrap"><svg class="menu__link-ico" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g id="server-02"><path id="Vector" d="M11.6213 2.76274C11.7633 2.44712 12.2367 2.44712 12.3787 2.76274C14.1146 6.73948 17.2865 9.89563 21.2633 11.6315C21.5789 11.7735 21.5789 12.247 21.2633 12.389C17.2865 14.1091 14.1146 17.281 12.3787 21.2578C12.2367 21.5734 11.7633 21.5734 11.6213 21.2578C9.88538 17.281 6.71346 14.1249 2.73671 12.389C2.4211 12.247 2.4211 11.7735 2.73671 11.6315C6.71346 9.91141 9.88538 6.73948 11.6213 2.76274Z" stroke-width="2" stroke="currentColor"/></g></svg><span>About us</span></span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                      
+<a data-hover="prevent-responsive" href="https://www.halo-lab.com/blog" class="menu__link resources-menu__link w-inline-block">
+  <span class="menu-link__text-wrap">
+
+<svg data-resource-icon="blog" class="menu__link-ico" width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M11.7242 20.2286V5.4172M11.7242 20.2286L10.2667 18.7712C9.44366 17.9481 8.32791 17.4858 7.16399 17.4858H3.49463C2.88869 17.4858 2.39844 16.9946 2.39844 16.3886V4.86863C2.39844 4.26269 2.88964 3.77148 3.49558 3.77148H7.71206C8.87598 3.77148 9.99223 4.23385 10.8152 5.05687L11.7242 5.96577L12.6331 5.05687C13.4561 4.23385 14.5723 3.77148 15.7362 3.77148H20.5013C21.1072 3.77148 21.5984 4.26269 21.5984 4.86863V16.3886C21.5984 16.9946 21.1072 17.4858 20.5013 17.4858H16.2848C15.1209 17.4858 14.0046 17.9481 13.1816 18.7712L11.7242 20.2286Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+<span>Our blog</span></span>
+  
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+</a>
+
+                      
+<a data-hover="prevent-responsive" href="https://www.halo-lab.com/pricing" class="menu__link resources-menu__link w-inline-block">
+  <span class="menu-link__text-wrap">
+
+<svg data-resource-icon="pricing" class="menu__link-ico" width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M9.55547 21.5574H4.75546C3.42997 21.5574 2.35546 20.4828 2.35547 19.1574L2.35556 4.75741C2.35557 3.43193 3.43008 2.35742 4.75556 2.35742H15.5558C16.8813 2.35742 17.9558 3.43194 17.9558 4.75742V9.55742M6.55584 7.15742H13.7558M6.55584 10.7574H13.7558M6.55584 14.3574H10.1558M13.1557 18.2484L18.2468 13.1573L21.6409 16.5514L16.5498 21.6426H13.1557V18.2484Z" stroke="currentColor" stroke-width="2"></path>
+</svg>
+
+<span>Calculator</span></span>
+  
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+</a>
+
+                      
+<a data-hover="prevent-responsive" href="https://www.halo-lab.com/opensource" class="menu__link resources-menu__link w-inline-block">
+  <span class="menu-link__text-wrap">
+
+<svg data-resource-icon="open-source" class="menu__link-ico" width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M21.5984 6.6C21.5984 8.58823 17.3004 10.2 11.9984 10.2C6.6965 10.2 2.39844 8.58823 2.39844 6.6M21.5984 6.6C21.5984 4.61177 17.3004 3 11.9984 3C6.6965 3 2.39844 4.61177 2.39844 6.6M21.5984 6.6V17.4C21.5984 19.3882 17.3004 21 11.9984 21C6.6965 21 2.39844 19.3882 2.39844 17.4V6.6M21.5984 12C21.5984 13.9882 17.3004 15.6 11.9984 15.6C6.6965 15.6 2.39844 13.9882 2.39844 12" stroke="currentColor" stroke-width="2"></path>
+</svg>
+
+<span>Open source</span></span>
+  
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+</a>
+
+                    </div>
+                  </nav>
+                </div>
+              </nav>
+            </div>
+            <div class="columns__col mod--header is-3">
+              <a data-hover="" href="https://www.halo-lab.com/contacts" class="button mod--header w-inline-block">
+                <span class="button__glow-ring" aria-hidden="true"></span><span class="button__glow-halo" aria-hidden="true"></span>
+                <div data-button-text="" class="button__txt mod--offset">Contact us</div>
+                <div data-hover-elem="" class="button__icons hide-mobile-portrait">
+                  <div data-hover-elem="" data-is-ix2-target="1" class="button__icon-lottie" data-w-id="e6307cba-5df9-9ee4-09f5-b7ff083f32ac" data-animation-type="lottie" data-src="../../documents/icon-pen.json" data-loop="1" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="1.5166666666666666" data-duration="0" data-loading="eager" data-ix2-initial-state="0"></div>
+                  <div data-hover-elem="" class="button__bg bg-color-white"></div>
+                </div>
+              </a>
+              <link rel="prefetch" href="https://www.halo-lab.com/contacts">
+              <div data-menu-open="" class="burger-wrap">
+                <img src="live/images/navigation-equals-mobile.svg" width="20" height="20" alt="" aria-hidden="true" class="header__default-icon">
+                <svg class="burger" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path data-anim="" class="burger__line is-1 anim" d="M21.5984 16.8002H2.39844" stroke="white" stroke-width="2"/>
+                  <path data-anim="" class="burger__line is-2 anim" d="M21.5984 7.2002H2.39844" stroke="white" stroke-width="2"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-menu-close="close" class="header__blur"></div>
+      </div>
+      <div data-menu-anim="" class="menu anim">
+        <div data-menu-anim="" class="container mod--menu anim">
+          <div data-menu-wrap="" class="menu__block">
+            <div data-menu-block="" class="menu__nav is--main">
+              <div data-submenu-button="services" class="header__nav-link mod--dropdown">
+                <div class="button__txt mod--nav">Services</div>
+                <div class="header__nav-arrow mod--dropdown w-embed"><svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 18L16 12L10 6" stroke="#02021E" stroke-width="2"></path>
+                  </svg></div>
+              </div>
+              <div data-submenu-button="industries" class="header__nav-link mod--dropdown">
+                <div class="button__txt mod--nav">Industries</div>
+                <div class="header__nav-arrow mod--dropdown w-embed"><svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 18L16 12L10 6" stroke="#02021E" stroke-width="2"></path>
+                  </svg></div>
+              </div>
+              <a href="https://www.halo-lab.com/projects" class="header__nav-link w-inline-block">
+                <div class="button__txt mod--nav">Projects</div>
+              </a>
+              <a href="https://www.halo-lab.com/services/dedicated-team" class="header__nav-link w-inline-block hide">
+                <div class="button__txt mod--nav">Dedicated team</div>
+              </a>
+              <div data-submenu-button="source" class="header__nav-link mod--dropdown">
+                <div class="button__txt mod--nav">Studio</div>
+                <div class="header__nav-arrow mod--dropdown w-embed"><svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 18L16 12L10 6" stroke="#02021E" stroke-width="2"></path>
+                  </svg></div>
+              </div>
+            </div>
+            <div data-submenu-block="services" data-services-menu-redesign class="menu__nav mod--services-redesign anim">
+              <div class="columns mod--menu mod--services-redesign">
+                <div data-submenu-back="" class="header__nav-link mod--dropdown is--back">
+                  <div class="button__txt">Back</div>
+                  <div class="header__nav-arrow mod--back w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 25" fill="none">
+                      <path d="M14 6.22941L8 12.4588L14 18.6882" stroke="#02021E" stroke-width="2"></path>
+                    </svg></div>
+                </div>
+                <div class="menu-dropdown is--border mod--services-core">
+                  <div class="menu-dropdown__toggle">
+                    <div class="menu__top-link mod--services-label">
+                      <div class="menu__service-title">Core Departments</div>
+                    </div>
+                  </div>
+                  <div class="menu-dropdown__list">
+                    <div class="services-menu__core-grid">
+                      <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/design/ui-ux-design" class="services-menu__core-card w-inline-block">
+                        <span class="services-menu__core-heading">
+                          <img src="live/images/header/product-design-ico.svg" loading="lazy" alt="" class="services-menu__core-icon">
+                          <span class="services-menu__core-title">UX/UI Design</span>
+                        </span>
+                        <span class="services-menu__core-description">User-led product design for long-term growth</span>
+                        
+<span data-hover-elem="" data-services-core-arrow="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+                      </a>
+                      <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/design/web-design" class="services-menu__core-card w-inline-block">
+                        <span class="services-menu__core-heading">
+                          <img src="live/images/header/web-design-ico.svg" loading="lazy" alt="" class="services-menu__core-icon">
+                          <span class="services-menu__core-title">Web design</span>
+                        </span>
+                        <span class="services-menu__core-description">End-to-end websites, from design to launch</span>
+                        
+<span data-hover-elem="" data-services-core-arrow="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+                      </a>
+                      <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/branding" class="services-menu__core-card w-inline-block">
+                        <span class="services-menu__core-heading">
+                          <img src="live/images/header/branding-ico.svg" loading="lazy" alt="" class="services-menu__core-icon">
+                          <span class="services-menu__core-title">Branding</span>
+                        </span>
+                        <span class="services-menu__core-description">Strategy + identity for ambitious digital-first brands</span>
+                        
+<span data-hover-elem="" data-services-core-arrow="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+                      </a>
+                      <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/development/web-development" class="services-menu__core-card w-inline-block">
+                        <span class="services-menu__core-heading">
+                          <img src="live/images/header/web-development-ico.svg" loading="lazy" alt="" class="services-menu__core-icon">
+                          <span class="services-menu__core-title">Web Development</span>
+                        </span>
+                        <span class="services-menu__core-description">From MVPs to scalable, robust digital products</span>
+                        
+<span data-hover-elem="" data-services-core-arrow="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+                      </a>
+                    </div>
+                    <a data-hover="prevent-responsive" data-services-discovery-parallax href="https://www.halo-lab.com/services/product-discovery" class="services-menu__discovery w-inline-block">
+                      <span class="services-menu__discovery-media" aria-hidden="true"><img data-services-discovery-image src="live/images/header/header-banner0bg.avif" loading="lazy" alt="" class="services-menu__discovery-image"></span>
+                      <span class="services-menu__discovery-content">
+                        <span class="services-menu__discovery-heading">
+                          <span class="services-menu__discovery-title">Product Discovery</span>
+                          <span class="services-menu__discovery-badge">1–2 weeks</span>
+                        </span>
+                        <span class="services-menu__discovery-description">Turn an idea into a clear, validated product plan</span>
+                      </span>
+                      <span class="services-menu__discovery-arrow" aria-hidden="true"><span data-hover-elem="" class="button__icon-anim is-diagonal"><svg class="services-menu__discovery-arrow-icon" width="100%" height="100%" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.148 12.901L14.148 5.90032L7.04635 5.90042M14.148 5.90032L5.89844 14.1499" stroke="#02021E" stroke-width="1.66667"></path>
+                          </svg><svg class="services-menu__discovery-arrow-icon icon-regular is-absolute-diagonal" width="100%" height="100%" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.148 12.901L14.148 5.90032L7.04635 5.90042M14.148 5.90032L5.89844 14.1499" stroke="#02021E" stroke-width="1.66667"></path>
+                          </svg></span></span>
+                    </a>
+                  </div>
+                </div>
+                <div class="menu-dropdown mod--services-catalog">
+                  <div class="menu-dropdown__list">
+                    <div class="services-menu__catalog-grid">
+                      <div class="services-menu__catalog-group">
+                        <div class="menu__top-link mod--services-label">
+                          <div class="menu__service-title">Design</div>
+                        </div>
+                        <div class="menu__links mod--services-list">
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/saas/design" class="menu__link services-menu__catalog-link w-inline-block"><span>SaaS Design</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/design/mobile-app-design" class="menu__link services-menu__catalog-link w-inline-block"><span>Mobile App Design</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/design/landing-page-design" class="menu__link services-menu__catalog-link w-inline-block"><span>Landing Page Design</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/design/web-redesign" class="menu__link services-menu__catalog-link w-inline-block"><span>Website Redesign</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/branding/rebranding" class="menu__link services-menu__catalog-link w-inline-block"><span>Rebranding</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/design/design-system" class="menu__link services-menu__catalog-link w-inline-block"><span>Design Systems</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/design/ui-ux-design-audit" class="menu__link services-menu__catalog-link w-inline-block"><span>UX Audit</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                        </div>
+                      </div>
+                      <div class="services-menu__catalog-group">
+                        <div class="menu__top-link mod--services-label">
+                          <div class="menu__service-title">Development</div>
+                        </div>
+                        <div class="menu__links mod--services-list">
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/ai/ai-integration" class="menu__link services-menu__catalog-link w-inline-block"><span>AI Integration</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/development/mobile-app-development" class="menu__link services-menu__catalog-link w-inline-block"><span>Mobile App Development</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/development/mvp-development" class="menu__link services-menu__catalog-link w-inline-block"><span>MVP Development</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/development/software-product-development" class="menu__link services-menu__catalog-link w-inline-block"><span>Software Development</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/development/cms-development" class="menu__link services-menu__catalog-link w-inline-block"><span>CMS Development</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/development/cloud-app-development" class="menu__link services-menu__catalog-link w-inline-block"><span>Cloud Development</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                          <a data-hover="prevent-responsive" href="https://www.halo-lab.com/services/development/api-development" class="menu__link services-menu__catalog-link w-inline-block"><span>API Development</span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-submenu-block="industries" data-industries-menu-redesign class="menu__nav mod--industries anim">
+              <div class="columns mod--menu mod--industries">
+                <div data-submenu-back="" class="header__nav-link mod--dropdown is--back">
+                  <div class="button__txt">Back</div>
+                  <div class="header__nav-arrow mod--back w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 25" fill="none">
+                      <path d="M14 6.22941L8 12.4588L14 18.6882" stroke="#02021E" stroke-width="2"></path>
+                    </svg></div>
+                </div>
+                <div class="menu-dropdown mod--industries">
+                  <div class="menu__top-link mod--services-label mod--industries-label"><div class="menu__service-title">Core Industries</div></div>
+                  <div class="industries-menu__grid">
+                    <a data-hover="prevent-responsive" href="../../healthcare" class="services-menu__core-card industries-menu__card is--healthcare w-inline-block">
+                      <span class="industries-menu__content">
+                        <span class="services-menu__core-heading industries-menu__heading">
+                          <img src="live/images/header/healthcare-ico.svg" alt="" class="services-menu__core-icon industries-menu__icon">
+                          <span class="services-menu__core-title industries-menu__title">Healthcare</span>
+                          
+<span data-hover-elem="" data-industries-arrow="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+                        </span>
+                        <span class="services-menu__core-description industries-menu__description">Solutions that simplify clinical workflows and improve patient engagement</span>
+                      </span>
+                      <span class="industries-menu__preview"><img src="live/images/header/healthcare-poster.avif" loading="lazy" width="368" height="252" alt="" decoding="async" class="industries-menu__image"></span>
+                    </a>
+                    <article class="services-menu__core-card industries-menu__card is--fintech">
+                      <span class="industries-menu__content">
+                        <span class="services-menu__core-heading industries-menu__heading">
+                          <img src="live/images/header/fintech-ico.svg" alt="" class="services-menu__core-icon industries-menu__icon">
+                          <span class="services-menu__core-title industries-menu__title">Fintech</span><span class="industries-menu__badge is--inline">Coming Soon</span>
+                        </span>
+                        <span class="services-menu__core-description industries-menu__description">Financial products that simplify complex workflows and build customer trust</span>
+                      </span>
+                      <span class="industries-menu__preview"><img src="live/images/header/fintech-img.avif" loading="lazy" width="368" height="252" alt="" decoding="async" class="industries-menu__image"><span class="industries-menu__preview-shade"></span><span class="industries-menu__badge">Coming Soon</span></span>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-submenu-block="source" class="menu__nav hide-desktop anim">
+              <div scroll-hide="" class="columns mod--menu">
+                <div data-submenu-back="" class="header__nav-link mod--dropdown is--back">
+                  <div class="button__txt">Back</div>
+                  <div class="header__nav-arrow mod--back w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 25" fill="none">
+                      <path d="M14 6.22941L8 12.4588L14 18.6882" stroke="#02021E" stroke-width="2"></path>
+                    </svg></div>
+                </div>
+                <div class="menu__links mod--resources">
+                  <a href="https://www.halo-lab.com/about-us" class="menu__link resources-menu__link w-inline-block"><span class="menu-link__text-wrap"><svg class="menu__link-ico" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g id="server-02"><path id="Vector" d="M11.6213 2.76274C11.7633 2.44712 12.2367 2.44712 12.3787 2.76274C14.1146 6.73948 17.2865 9.89563 21.2633 11.6315C21.5789 11.7735 21.5789 12.247 21.2633 12.389C17.2865 14.1091 14.1146 17.281 12.3787 21.2578C12.2367 21.5734 11.7633 21.5734 11.6213 21.2578C9.88538 17.281 6.71346 14.1249 2.73671 12.389C2.4211 12.247 2.4211 11.7735 2.73671 11.6315C6.71346 9.91141 9.88538 6.73948 11.6213 2.76274Z" stroke-width="2" stroke="currentColor"/></g></svg><span>About us</span></span>
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+</a>
+                      
+<a data-hover="prevent-responsive" href="https://www.halo-lab.com/blog" class="menu__link resources-menu__link w-inline-block">
+  <span class="menu-link__text-wrap">
+
+<svg data-resource-icon="blog" class="menu__link-ico" width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M11.7242 20.2286V5.4172M11.7242 20.2286L10.2667 18.7712C9.44366 17.9481 8.32791 17.4858 7.16399 17.4858H3.49463C2.88869 17.4858 2.39844 16.9946 2.39844 16.3886V4.86863C2.39844 4.26269 2.88964 3.77148 3.49558 3.77148H7.71206C8.87598 3.77148 9.99223 4.23385 10.8152 5.05687L11.7242 5.96577L12.6331 5.05687C13.4561 4.23385 14.5723 3.77148 15.7362 3.77148H20.5013C21.1072 3.77148 21.5984 4.26269 21.5984 4.86863V16.3886C21.5984 16.9946 21.1072 17.4858 20.5013 17.4858H16.2848C15.1209 17.4858 14.0046 17.9481 13.1816 18.7712L11.7242 20.2286Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+<span>Our blog</span></span>
+  
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+</a>
+
+                  
+<a data-hover="prevent-responsive" href="https://www.halo-lab.com/pricing" class="menu__link resources-menu__link w-inline-block">
+  <span class="menu-link__text-wrap">
+
+<svg data-resource-icon="pricing" class="menu__link-ico" width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M9.55547 21.5574H4.75546C3.42997 21.5574 2.35546 20.4828 2.35547 19.1574L2.35556 4.75741C2.35557 3.43193 3.43008 2.35742 4.75556 2.35742H15.5558C16.8813 2.35742 17.9558 3.43194 17.9558 4.75742V9.55742M6.55584 7.15742H13.7558M6.55584 10.7574H13.7558M6.55584 14.3574H10.1558M13.1557 18.2484L18.2468 13.1573L21.6409 16.5514L16.5498 21.6426H13.1557V18.2484Z" stroke="currentColor" stroke-width="2"></path>
+</svg>
+
+<span>Calculator</span></span>
+  
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+</a>
+
+                  
+<a data-hover="prevent-responsive" href="https://www.halo-lab.com/opensource" class="menu__link resources-menu__link w-inline-block">
+  <span class="menu-link__text-wrap">
+
+<svg data-resource-icon="open-source" class="menu__link-ico" width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M21.5984 6.6C21.5984 8.58823 17.3004 10.2 11.9984 10.2C6.6965 10.2 2.39844 8.58823 2.39844 6.6M21.5984 6.6C21.5984 4.61177 17.3004 3 11.9984 3C6.6965 3 2.39844 4.61177 2.39844 6.6M21.5984 6.6V17.4C21.5984 19.3882 17.3004 21 11.9984 21C6.6965 21 2.39844 19.3882 2.39844 17.4V6.6M21.5984 12C21.5984 13.9882 17.3004 15.6 11.9984 15.6C6.6965 15.6 2.39844 13.9882 2.39844 12" stroke="currentColor" stroke-width="2"></path>
+</svg>
+
+<span>Open source</span></span>
+  
+<span data-hover-elem="" class="overflow-hidden services-menu__arrow-wrap" aria-hidden="true">
+  <span data-hover-elem="" class="menu__link-arrow w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+      <path fill-rule="evenodd" d="m5.969 2.07 5.968 5.97-5.968 5.968L4.5 12.539 9 8.04l-4.5-4.5 1.469-1.468Z" clip-rule="evenodd"></path>
+    </svg></span>
+</span>
+
+</a>
+
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="menu__btn-wrap">
+            <a data-menu-btn-contact="" data-hover="" href="https://www.halo-lab.com/contacts" class="button is-small is-white mod--mob-menu w-inline-block">
+              <div data-button-text="" class="button__txt">Contact us</div>
+              <div data-hover-elem="" class="button__icons">
+                <div data-hover-elem="" data-is-ix2-target="1" class="button__icon-lottie" data-w-id="9a7f1e43-c3c8-3ced-5fe1-c8b9d94aa658" data-animation-type="lottie" data-src="../../documents/icon-pen.json" data-loop="1" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="1.5166666666666666" data-duration="0" data-loading="eager" data-ix2-initial-state="0"></div>
+                <div data-hover-elem="" class="button__bg bg-color-white"></div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div data-menu-close="" class="menu__close hide"></div>
+      </div>
+    </header>
+    
+    
+
+    <main data-project-slug="wealthtrace" class="main mod--case">
+      
+      <section style="background:linear-gradient(160deg, #000218 16%, #06132f 100%)" class="section padding-bottom-0">
+        <div class="container">
+          <div class="columns mod--project-new-hero">
+            <div class="columns__col mod--project-new-hero is--1">
+              <div class="project-new-hero__logo-wrap">
+                
+                <img src="assets/wealthtrace-logo.svg" loading="eager" alt="" class="project-new-hero__logo">
+                <div class="text-size-24">WealthTrace</div>
+              </div>
+              <h1 class="heading-1-service">Turning a retirement planning engine into a guided, trustworthy product</h1>
+            </div>
+            <div class="columns__col mod--project-new-hero is--2">
+              <div class="branding-hero__aside"><p class="branding-hero__lead">A fintech planning web app that stress-tests retirement plans against real portfolios and decades of market history</p><button type="button" class="button is-simple is--primary wt-presentation-button" aria-haspopup="dialog">Show me presentation</button></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section style="background:linear-gradient(160deg, #000218 16%, #06132f 100%)" class="section padding-0 overflow-hidden">
+        <div class="video-wrapper">
+          <div class="video-loader">
+            <div class="video-loader__spinner w-embed"><svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" fill="none" data-spinner="true" class="vp-spin" data-component-type="spinner"><circle data-spinner-trace="true" cx="24" cy="24" r="22" stroke="white"></circle><circle data-spinner-circle="true" cx="24" cy="24" r="22" stroke="white"></circle></svg></div>
+          </div>
+          <div data-hide-after-before class="w-richtext"><figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="2880" height="1620" style="height:auto" alt="Retirement planning dashboard interface" src="assets/wealthtrace-hero.avif" fetchpriority="high" decoding="async"></div></figure></div>
+        </div>
+      </section>
+      
+
+      <nav class="case-nav" aria-label="Case study"><div><a href="#assignment">About the project</a><a href="#product">Challenges &amp; solutions</a><a href="#process">Our process</a><a href="#outcome">Results</a><a href="#approach">Back office</a></div></nav>
+<section id="assignment" class="section mod--project-new-about">
+        <div class="container">
+          <div data-hide-after-before data-links-underline="blue" class="project-new__rich-about w-richtext"><h2>About the project</h2>
+<p><strong>WealthTrace is a US-based retirement planning web app for DIY investors and financial advisors, operating since 2011. Its projection model runs on the user’s actual accounts and holdings and stress-tests every plan against 1,000 simulated market paths to gauge retirement readiness.</strong></p>
+<p>The Monte Carlo model maps individual holdings to asset classes, using weighted average returns and 50 years of historical data to model volatility and correlations. A Guardrails simulator then raises or lowers retirement spending whenever the portfolio crosses a set threshold, showing how flexible withdrawals change the plan’s outcome.</p></div>
+          
+          
+            <div class="project-new__services">
+              
+                <div class="project-new__industry">
+                  <div class="opacity-40">Industry</div>
+                  <div class="collection w-dyn-list"><div role="list" class="collection__list mod--project-new-about w-dyn-items">
+                    <div data-hover role="listitem" class="collection__item mod--project-new-about w-dyn-item"><div data-button-text class="text-weight-medium">Finance</div><a href="https://www.halo-lab.com/project-industry/finance" class="project-new-services__link w-inline-block"></a></div>
+                  </div></div>
+                </div>
+              
+              
+                <div class="opacity-40">Services</div>
+                <div class="collection w-dyn-list"><div role="list" class="collection__list mod--project-new-about w-dyn-items">
+                  <div data-hover role="listitem" class="collection__item mod--project-new-about w-dyn-item"><div data-button-text class="text-weight-medium">Branding</div><a href="https://www.halo-lab.com/services/branding" class="project-new-services__link w-inline-block"></a></div><div data-hover role="listitem" class="collection__item mod--project-new-about w-dyn-item"><div data-button-text class="text-weight-medium">Web App Design</div><a href="https://www.halo-lab.com/services/design/ui-ux-design" class="project-new-services__link w-inline-block"></a></div><div role="listitem" class="collection__item mod--project-new-about w-dyn-item"><div class="text-weight-medium">Product Audit</div></div>
+                </div></div>
+              
+            </div>
+          
+        </div>
+        
+        <div class="container">
+          <div class="project-new__numbers">
+            <div data-rich-icon-numbers data-hide-after-before class="project-new__rich-numbers w-richtext"><ul><li>Rating on Google<br>backed by 50+ reviews <strong>4.9<img src="live/images/projects/shared-numbers-rating-star.svg" alt="" width="48" height="46" class="project-new__numbers-star"></strong></li><li>Market simulations behind<br>every retirement plan <strong>1,000<img src="assets/market-paths.svg" alt="" width="48" height="48" class="project-new__numbers-star"></strong></li></ul></div>
+            <div class="project-new__cta"><img src="live/images/webflow-cdn/webflow-9e437a28e341b251.avif" loading="lazy" alt="" width="92" height="48" class="project-new__cta-ava"><div class="project-new__cta-title-wrap"><div class="project-new__cta-title">Want to discuss your product vision with our team?</div></div><a data-hover href="https://www.halo-lab.com/contacts" class="button is-small-simple color-white w-inline-block"><div data-button-text class="button__txt">Book a call</div></a></div>
+          </div>
+        </div>
+        
+      </section>
+
+      <section class="section overflow-clip">
+        <div class="container">
+          <div fs-richtext-element="rich-text" data-links-underline="blue" data-hide-after-before data-block="rich-main-new" class="project-new__rich-main w-richtext">
+            <figure class="w-richtext-figure-type-image w-richtext-align-normal" data-rt-type="image" data-rt-align="normal"><div><img width="784" height="944" style="height:auto" alt="WealthTrace brand materials" src="assets/wealthtrace-about-left.avif" loading="lazy" decoding="async"></div></figure>
+<figure class="w-richtext-figure-type-image w-richtext-align-center" data-rt-type="image" data-rt-align="center"><div><img width="1776" height="1172" style="height:auto" alt="Mobile retirement planning interface" src="assets/wealthtrace-about-right.avif" loading="lazy" decoding="async"></div></figure>
+<section class="highlights" id="product" aria-labelledby="key-title">
+<h2 id="key-title">Challenges &amp; solutions</h2>
+<div class="highlights-grid">
+<article class="case-story">
+  <div class="story-copy"><span class="story-index">01 / Guided setup</span>
+  <h3>Guiding users through their first plan</h3>
+  <p>A blank plan gave first-time investors little indication of which details to enter first. The founder told us that some users missed entire sections of WealthTrace.</p>
+  <p>We added a setup bar that shows the next step and used empty states to explain what to add. Field hints clarify financial terms as users enter data, and they can reopen a page tour from the sidebar at any time.</p></div>
+  <button type="button" class="story-screen" aria-label="Enlarge Guided setup image" aria-haspopup="dialog"><img src="assets/shot-setup.svg" alt="Plan setup progress and account guidance" loading="lazy"></button>
+</article>
+<article class="case-story">
+  <div class="story-copy"><span class="story-index">02 / Dashboard</span>
+  <h3>Making retirement projections easier to read</h3>
+  <p>Investors could see their balances, but how would those figures change by the time they retired? Answering that question meant piecing together information across several tabs.</p>
+  <p>We gave asset allocation, investment balances and net worth their own views. We marked life events on the projection timeline so investors can find their retirement date, adjust the time range and inspect values at specific points.</p></div>
+  <button type="button" class="story-screen" aria-label="Enlarge Dashboard image" aria-haspopup="dialog"><img src="assets/shot-dashboard.svg" alt="Dashboard with retirement milestone and plan confidence" loading="lazy"></button>
+</article>
+<article class="case-story">
+  <div class="story-copy"><span class="story-index">03 / Financial Profile</span>
+  <h3>Previewing changes before saving</h3>
+  <p>On the old Cash Flow Inputs screen, investors could edit dozens of figures without a clear way to compare a proposed change with their current plan.</p>
+  <p>We grouped income, expenses, assets and liabilities in Financial Profile and moved the forecast above the inputs. When someone edits an expense, a dashed line previews the new projection alongside the saved plan. They can compare both outcomes before deciding whether to save.</p></div>
+  <button type="button" class="story-screen" aria-label="Enlarge Financial Profile image" aria-haspopup="dialog"><img src="assets/shot-profile.svg" alt="Financial Profile with a preview of edited expenses" loading="lazy"></button>
+</article>
+</div></section>
+<h2 id="process">Our process</h2><p>Throughout the 6-month project, we worked in live reviews with the founder, reshaping the core of WealthTrace’s web app around guidance and visible cause and effect. Branding ran alongside it from the first weeks, building an identity with the authority its analytics had earned and the restraint the finance world expects.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="2624" height="1476" style="height:auto" alt="Financial planning user research" src="assets/wealthtrace-challenge.avif" loading="lazy" decoding="async"></div></figure>
+<h3 id="product-design">Product design</h3><p>WealthTrace built its name on professional-grade retirement projections, from Monte Carlo simulations to Roth conversion scenarios, earning a place in U.S. News’s roundups of retirement planning tools. The redesign had to make that depth easy for any investor to explore, so people could quickly understand their own plan while keeping every setting and assumption experienced users relied on.</p><p>{{dropdowns-1}}</p><p><span class="process-outcome">Product design outcome:</span>WealthTrace received a complete design for its core experience, from the first blank plan to the dashboard, which guides newcomers step by step and keeps the full analytical depth one click away for experienced investors. With responsive, development-ready layouts in hand, the team can build the new interface on its C# front end, while its 2026 releases keep expanding the product with Monte Carlo guardrails and the Trace AI planning assistant.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="2624" height="1476" style="height:auto" alt="WealthTrace financial dashboard and branded merchandise" src="assets/wealthtrace-product-interlude.avif" loading="lazy" decoding="async"></div></figure>
+<h3 id="branding">Branding</h3><p>WealthTrace’s modeling was built for demanding, financially literate users who judged a platform by its precision, yet its brand looked like it belonged to a healthcare app. Logos, colors, and fonts had drifted apart between the website and the product, which eroded trust. In parallel with app design, our team led a complete <a href="https://www.halo-lab.com/services/branding/rebranding">rebranding</a> to make WealthTrace look like what its analytics already were, an institutional-grade planner, unmistakably financial and consistent at every touchpoint.</p><p>{{dropdowns-2}}</p><p><span class="process-outcome">Branding outcome:</span>WealthTrace now looks as precise and credible as the planning engine behind it, with an identity that places it firmly in the world of serious finance and speaks directly to experienced investors. A consistent visual language now spans the redesigned product and the website, anchoring the new interface and giving WealthTrace a recognizable face to carry its reputation into every new feature and campaign.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="2624" height="1476" style="height:auto" alt="WealthTrace outdoor advertising design" src="assets/wealthtrace-results.avif" loading="lazy" decoding="async"></div></figure>
+<h2 id="outcome">Results</h2><ul><li>The redesigned dashboard became one of WealthTrace’s strongest sales assets, leading the homepage as the clearest demonstration of the product’s value</li><li>Guided onboarding lowered the entry barrier for DIY investors while leaving advisors the full depth of the planner</li><li><a href="https://app.mywealthtrace.com/">The WealthTrace app</a> now carries high marks across review platforms, including 4.9 stars from 59 reviews on Google, 4.8 from 494 ratings on Featured Customers and 5.0 from 72 reviews on Setmore</li><li>Following design handoff, WealthTrace moved its dev partner onto implementing the app redesign, starting with the dashboard and Financial Profile that the founder ranked first</li><li>The new identity now runs across the <a href="https://app.mywealthtrace.com/">app</a>, the <a href="https://www.mywealthtrace.com/">website</a> and WealthTrace’s marketing, holding every touchpoint to one visual system</li><li>In July 2026, the company launched Trace AI, an assistant on the Deluxe and Advisor plans that explains projections, Monte Carlo outcomes and Roth conversions in plain language</li></ul>
+<h2 id="approach">Back office</h2><p>Strong results start with open dialogue. At every stage, we work closely with the client’s team, running workshops, gathering feedback, and refining ideas through multiple iterations. If your product needs the same level of care, <a href="https://www.halo-lab.com/contacts">contact us</a> — and we’ll help turn complexity into an experience people can understand, trust, and use with confidence.</p><p>{{approach}}</p>
+
+            <div data-project-component="{{dropdowns-1}}" data-dropdown-mode="every" data-dropdown-group fs-richtext-component="dropdowns-1" class="project-new__drops"></div>
+            <div data-project-component="{{dropdowns-2}}" data-dropdown-mode="every" data-dropdown-group fs-richtext-component="dropdowns-2" class="project-new__drops"></div>
+            
+            
+            
+            <div data-project-component="{{approach}}" data-dropdown-mode="every" data-dropdown-group fs-richtext-component="approach" class="project-new__drops mod--approach"></div>
+
+            
+              
+              
+              
+            
+              
+              
+              
+            
+              
+              
+              
+            
+
+            
+            
+            
+          </div>
+        </div>
+      </section>
+
+      
+        <section class="section mod--project-new-relative">
+          <div class="container">
+            <h2 class="h2 is--secondary">Other Cases</h2>
+            <div data-collection-relative="similar" class="ai-collection w-dyn-list">
+              <div role="list" class="ai-collection__list w-dyn-items">
+                
+                  
+                  <div data-card-style="Medium" role="listitem" class="ai-collection__item w-dyn-item">
+                    <div data-hover-parent class="ai-card">
+                      <a fs-list-element="item-link" data-hover href="https://www.halo-lab.com/projects/stay" class="ai-card__img-link w-inline-block"><img alt="Building a trust-first brand and product for an expat insurance brokerage" loading="lazy" data-hover-elem src="live/images/projects/6a58a78a4805d4f812bf939f_stay-preview.webp" class="ai-card__img"></a>
+                      <div class="ai-card__content">
+                        <div class="ai-card__tags-wrap"><div class="ai-card__tags is--first"><span class="post-card__tag">Finance</span></div></div>
+                        <a data-hover href="https://www.halo-lab.com/projects/stay" class="post-card__title-link w-inline-block"><h2 class="post-card__title">Building a trust-first brand and product for an expat insurance brokerage<span class="post-card__span-icons"><span data-post-card-arrow class="post-card__icons"><span data-hover-elem class="button__icon-anim"><span class="post-card__icon opacity-0 w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19 19" width="100%" height="100%"><path fill-rule="evenodd" d="M6.25.879 14.871 9.5l-8.62 8.622L4.128 16l6.5-6.5-6.5-6.5L6.25.88Z" clip-rule="evenodd"></path></svg></span><span class="post-card__icon is-icon-absolute w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19 19" width="100%" height="100%"><path fill-rule="evenodd" d="M6.25.879 14.871 9.5l-8.62 8.622L4.128 16l6.5-6.5-6.5-6.5L6.25.88Z" clip-rule="evenodd"></path></svg></span></span></span></span></h2></a>
+                      </div>
+                    </div>
+                  </div>
+                
+                  
+                  <div data-card-style="Medium" role="listitem" class="ai-collection__item w-dyn-item">
+                    <div data-hover-parent class="ai-card">
+                      <a fs-list-element="item-link" data-hover href="https://www.halo-lab.com/projects/aybank" class="ai-card__img-link w-inline-block"><img alt="Building a global neobank brand that feels innovative and trustworthy" loading="lazy" data-hover-elem src="live/images/projects/aybank-preview-2026-10-20.avif" class="ai-card__img"></a>
+                      <div class="ai-card__content">
+                        <div class="ai-card__tags-wrap"><div class="ai-card__tags is--first"><span class="post-card__tag">Finance</span></div></div>
+                        <a data-hover href="https://www.halo-lab.com/projects/aybank" class="post-card__title-link w-inline-block"><h2 class="post-card__title">Building a global neobank brand that feels innovative and trustworthy<span class="post-card__span-icons"><span data-post-card-arrow class="post-card__icons"><span data-hover-elem class="button__icon-anim"><span class="post-card__icon opacity-0 w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19 19" width="100%" height="100%"><path fill-rule="evenodd" d="M6.25.879 14.871 9.5l-8.62 8.622L4.128 16l6.5-6.5-6.5-6.5L6.25.88Z" clip-rule="evenodd"></path></svg></span><span class="post-card__icon is-icon-absolute w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19 19" width="100%" height="100%"><path fill-rule="evenodd" d="M6.25.879 14.871 9.5l-8.62 8.622L4.128 16l6.5-6.5-6.5-6.5L6.25.88Z" clip-rule="evenodd"></path></svg></span></span></span></span></h2></a>
+                      </div>
+                    </div>
+                  </div>
+                
+              </div>
+            </div>
+            <div data-collection-relative="any" class="ai-collection hide w-dyn-list">
+              <div role="list" class="ai-collection__list w-dyn-items">
+                
+                  
+                  <div data-card-style="Medium" role="listitem" class="ai-collection__item w-dyn-item">
+                    <div data-hover-parent class="ai-card">
+                      <a fs-list-element="item-link" data-hover href="https://www.halo-lab.com/projects/giftful" class="ai-card__img-link w-inline-block"><img alt="Evolving a trusted wishlist app into a community-first discovery space" loading="lazy" data-hover-elem src="live/images/projects/giftful-card.avif" class="ai-card__img"></a>
+                      <div class="ai-card__content">
+                        <div class="ai-card__tags-wrap"><div class="ai-card__tags is--first"><span class="post-card__tag">Social &amp; Networking</span></div></div>
+                        <a data-hover href="https://www.halo-lab.com/projects/giftful" class="post-card__title-link w-inline-block"><h2 class="post-card__title">Evolving a trusted wishlist app into a community-first discovery space<span class="post-card__span-icons"><span data-post-card-arrow class="post-card__icons"><span data-hover-elem class="button__icon-anim"><span class="post-card__icon opacity-0 w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19 19" width="100%" height="100%"><path fill-rule="evenodd" d="M6.25.879 14.871 9.5l-8.62 8.622L4.128 16l6.5-6.5-6.5-6.5L6.25.88Z" clip-rule="evenodd"></path></svg></span><span class="post-card__icon is-icon-absolute w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19 19" width="100%" height="100%"><path fill-rule="evenodd" d="M6.25.879 14.871 9.5l-8.62 8.622L4.128 16l6.5-6.5-6.5-6.5L6.25.88Z" clip-rule="evenodd"></path></svg></span></span></span></span></h2></a>
+                      </div>
+                    </div>
+                  </div>
+                
+                  
+                  <div data-card-style="Medium" role="listitem" class="ai-collection__item w-dyn-item">
+                    <div data-hover-parent class="ai-card">
+                      <a fs-list-element="item-link" data-hover href="https://www.halo-lab.com/projects/redpath" class="ai-card__img-link w-inline-block"><img alt="Improving adherence and accelerating treatment for oncology patients" loading="lazy" data-hover-elem src="live/images/projects/6ab25ca584546bc71fefcfd5_6ab25b26e74e772c864a548f_redpath-preview.webp" class="ai-card__img"></a>
+                      <div class="ai-card__content">
+                        <div class="ai-card__tags-wrap"><div class="ai-card__tags is--first"><span class="post-card__tag">Healthcare</span></div></div>
+                        <a data-hover href="https://www.halo-lab.com/projects/redpath" class="post-card__title-link w-inline-block"><h2 class="post-card__title">Improving adherence and accelerating treatment for oncology patients<span class="post-card__span-icons"><span data-post-card-arrow class="post-card__icons"><span data-hover-elem class="button__icon-anim"><span class="post-card__icon opacity-0 w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19 19" width="100%" height="100%"><path fill-rule="evenodd" d="M6.25.879 14.871 9.5l-8.62 8.622L4.128 16l6.5-6.5-6.5-6.5L6.25.88Z" clip-rule="evenodd"></path></svg></span><span class="post-card__icon is-icon-absolute w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19 19" width="100%" height="100%"><path fill-rule="evenodd" d="M6.25.879 14.871 9.5l-8.62 8.622L4.128 16l6.5-6.5-6.5-6.5L6.25.88Z" clip-rule="evenodd"></path></svg></span></span></span></span></h2></a>
+                      </div>
+                    </div>
+                  </div>
+                
+              </div>
+            </div>
+          </div>
+        </section>
+      
+
+      
+      
+
+
+
+
+
+
+
+
+
+        <section data-attr="discuss-section" data-wf--block---update-discuss--variant="without-line" class="section mod--new-discuss w-variant-9becc955-a4f7-8a6e-9d6c-475c5e79e963">
+          <div class="container mod--new-discuss w-variant-0443532b-084b-84b1-1c7c-97011410ec95 pointer-events-off">
+            <div class="new-discuss w-variant-9becc955-a4f7-8a6e-9d6c-475c5e79e963">
+              <div class="new-discuss__text-wrap">
+                <div class="new-discuss__title-wrap">
+                  <h2 data-gsap-line="" class="heading-3 text-weight-semibold is--h4-mobile">Ready to discuss your project with&nbsp;us?</h2><img src="live/images/spin.gif" loading="lazy" alt="" class="final-cta__spin-gif w-variant-0443532b-084b-84b1-1c7c-97011410ec95">
+                </div>
+                <div data-gsap-blur="" class="new-discuss__text w-variant-9becc955-a4f7-8a6e-9d6c-475c5e79e963">Let’s talk about how we can design, build, and grow a product that puts you in the top 1%</div>
+              </div>
+              
+
+<a data-hover="" href="https://www.halo-lab.com/contacts" class="button is-simple pointer-events-on w-variant-9becc955-a4f7-8a6e-9d6c-475c5e79e963 w-inline-block is--primary">
+  <div data-button-text="" class="button__txt">GET IN TOUCH</div>
+</a>
+
+
+            </div>
+          </div>
+          
+          
+  
+
+
+<div class="final-cta w-variant-0443532b-084b-84b1-1c7c-97011410ec95">
+  <div class="final-cta__orbit w-variant-0443532b-084b-84b1-1c7c-97011410ec95">
+    <div class="final-cta__wheel">
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot1.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot2.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot3.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot4.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot5.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot6.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot7.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot8.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot9.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot10.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot11.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot12.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot13.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot14.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot15.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+      <div class="final-cta__shot w-variant-0443532b-084b-84b1-1c7c-97011410ec95"><div class="final-cta__shot-wrap"><img src="live/images/shot16.webp" loading="lazy" alt="" class="final-cta__shot-img"></div></div>
+      
+    </div>
+  </div>
+</div>
+
+          <div class="new-discuss__bg-grad w-variant-9becc955-a4f7-8a6e-9d6c-475c5e79e963"></div>
+        </section>
+
+      
+    </main>
+
+    
+    <div class="project__components">
+      <div data-delay="0" data-hover="false" data-dropdowns-input="dropdown" class="dropdown w-dropdown">
+        <div class="dropdown-toggle mod--project-new w-dropdown-toggle"><div data-dropdowns-input="title"></div><div class="dropdown__icon-wrap"><div class="dropdown__icons"><div class="dropdown__icon is-open w-embed"><svg aria-hidden="true" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%"><path d="M12 5V19" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path><path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path></svg></div><div class="dropdown__icon is-close w-embed"><svg aria-hidden="true" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%"><path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path></svg></div></div><div class="button__bg"></div></div></div>
+        <nav class="dropdown-list w-dropdown-list"><div data-dropdowns-input="rich" class="project-new__rich-dropdown w-richtext"></div></nav>
+      </div>
+      <div data-dropdowns-output="1" class="project-new__rich-dropdown w-richtext"><h3>01 · Discovery &amp; research</h3><p>A strong redesign starts with knowing what users already expect from the market, so we opened with competitor research into top consumer planners, studying how they guide users through onboarding, present dense data and let people test scenarios. The insights showed that the leaders won on guidance and quick scenario testing, yet none paired that ease with deep, explorable analysis and projections built on the investor’s actual holdings, which became the space where WealthTrace could differentiate.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="1776" height="1000" style="height:auto" alt="Financial planning dashboard components" src="assets/wealthtrace-product-research.avif" loading="lazy" decoding="async"></div></figure><h4>Deliverables:</h4><ul>
+<li>Competitor analysis</li>
+<li>UX pattern review</li>
+</ul><h3>02 · Product audit</h3><p>After the market review, we conducted a full <a href="https://www.halo-lab.com/services/design/ui-ux-design-audit">UX design audit</a> of the live product, evaluating every screen of a demo plan from a first-time user’s perspective. The audit confirmed a mature feature set and a robust analytical core, from granular tax configuration to account aggregation. However, to deliver a clearer, more credible experience the product required a stronger visual hierarchy, consistent interaction patterns and a closer fit between its underlying logic and user expectations.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="888" height="500" style="height:auto" alt="Financial web app UX audit findings" src="assets/wealthtrace-product-audit.svg" loading="lazy" decoding="async"></div></figure><h4>Deliverables:</h4><ul>
+<li>Product UX audit</li>
+<li>Design priority roadmap</li>
+</ul><h3>03 · Guided user experience</h3><p>In complex financial software, users tend to adopt the features they can find and understand, so guidance became an essential part of the product. We placed a page-specific Guided Tour one click away in the sidebar, while a step-by-step setup bar and clear empty states led new users from a blank plan to a complete one. Inline hints next to input fields and explanatory notes, such as the one describing the live preview line, clarified the financial logic at the moment users needed it.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="888" height="500" style="height:auto" alt="Guided user experience for financial software" src="assets/wealthtrace-product-guidance.svg" loading="lazy" decoding="async"></div></figure><h4>Deliverables:</h4><ul>
+<li>Page-specific Guided Tour</li>
+<li>Plan setup flow</li>
+<li>Inline guidance</li>
+</ul><h3>04 · Dashboard design</h3><p>Investors open the dashboard to check their current position and long-term outlook, so we brought both into a single view. We replaced dense tabs with focused blocks for allocation, investment balances and net worth, each comparing today’s figures with projected outcomes at each partner’s retirement and the end of the plan. Life milestones on the timeline showed how events like a mortgage payoff shaped the plan, while flexible chart periods and tooltips let users explore the numbers at their own depth.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="1776" height="1000" style="height:auto" alt="Investment dashboard design" src="assets/wealthtrace-product-dashboard.avif" loading="lazy" decoding="async"></div></figure><h4>Deliverables:</h4><ul>
+<li>Dashboard</li>
+<li>Interactive projection charts</li>
+</ul><h3>05 · Responsive &amp; development-ready design</h3><p>Although most users planned on laptops, some still used tablets and phones, so layouts collapsed the navigation on narrower screens and adapted down to mobile. Key flows were delivered with their main screen states and layouts for every breakpoint, prepared for WealthTrace’s developers to implement in the C# front end.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="1776" height="1000" style="height:auto" alt="Responsive retirement planning web app" src="assets/wealthtrace-product-responsive.avif" loading="lazy" decoding="async"></div></figure><h4>Deliverables:</h4><ul>
+<li>Responsive layouts</li>
+<li>Development handoff</li>
+</ul></div>
+      <div data-dropdowns-output="2" class="project-new__rich-dropdown w-richtext"><h3>01 · Brand research</h3><p>To see how wealth management brands earn investors’ trust, we evaluated the logotypes and visual identities of the category leaders. Most courted their audience with friendliness, through rounded shapes, playful art and smiling faces. Yet for WealthTrace’s financially literate, high-net-worth audience, we saw the strongest differentiation in exactness and set a direction around modular forms and geometric data blocks that read as structure, control and confident decision-making.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="1776" height="1000" style="height:auto" alt="Financial software competitor brand analysis" src="assets/wealthtrace-branding-research.avif" loading="lazy" decoding="async"></div></figure><h4>Deliverables:</h4><ul>
+<li>Competitor brand audit</li>
+</ul><h3>02 · Logo concepts</h3><p>Building on the idea of a trace, we explored a range of marks that expressed movement and the flow of financial data through reduced, balanced shapes. From these, we settled on an upward-reaching letter “W” formed by rising, slanted bars. The form read as traced rays and signals, echoing the account data WealthTrace refreshes every day. Paired with a confident wordmark, it united the two ideas within the name: wealth that grows step by step and a trace one can follow.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="888" height="500" style="height:auto" alt="WealthTrace logo design" src="assets/wealthtrace-branding-logo.svg" loading="lazy" decoding="async"></div></figure><h4>Deliverables:</h4><ul>
+<li>Logo concepts</li>
+<li>Wordmark &amp; logomark</li>
+</ul><h3>03 · Identity design</h3><p>Hyper Blue became the core of the palette, supported by restrained neutrals that minimized visual noise around dense figures. We also introduced brighter secondary shades, which the product used for chart series, account statuses and plan badges, so every hue carried its own meaning. Together they set the precise, institutional tone envisioned for WealthTrace, further strengthened by Inter Tight, a compact, highly legible typeface for numbers and labels.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="888" height="500" style="height:auto" alt="WealthTrace brand color palette" src="assets/wealthtrace-branding-identity.svg" loading="lazy" decoding="async"></div></figure><h4>Deliverables:</h4><ul>
+<li>Color &amp; typography system</li>
+<li>Data color coding</li>
+</ul><h3>04 · Brand guidelines</h3><p>To keep the identity consistent as WealthTrace grew, we packaged logo rules, colors, and typography into concise guidelines. They gave the client’s teams working on the product, website, and marketing one reliable reference, ensuring the brand looked and felt consistent across every touchpoint.</p>
+<figure class="w-richtext-figure-type-image w-richtext-align-fullwidth" data-rt-type="image" data-rt-align="fullwidth"><div><img width="1776" height="1000" style="height:auto" alt="WealthTrace visual identity applications" src="assets/wealthtrace-branding-guidelines.avif" loading="lazy" decoding="async"></div></figure><h4>Deliverables:</h4><ul>
+<li>Brand guidelines</li>
+<li>Product UI applications</li>
+</ul></div>
+      
+      
+      
+      <div data-approach-output class="project-new__rich-approach w-richtext"><h3>Team</h3><ul><li><strong>1</strong> PM</li><li><strong>2</strong> Product Designers</li><li><strong>2</strong> Brand Designers</li></ul><h3>Technologies</h3></div>
+      <div data-tech-output class="collection mod--project-new-tech w-dyn-list"><div role="list" class="collection__list mod--project-new-tech w-dyn-items"><div role="listitem" class="collection__item mod--project-new-tech w-dyn-item"><img src="live/images/project-technologies/Figma.svg" loading="lazy" alt="" class="project-new-tech__logo"><div data-button-text class="text-weight-medium">Figma</div></div></div></div>
+    </div>
+    
+    <link href="live/css/footer-redesign.css" rel="stylesheet" type="text/css">
+<footer class="footer footer--redesign">
+      
+      <div class="section mod--footer">
+        <div class="container">
+          <div class="footer-redesign">
+            <div class="footer-redesign__details">
+              <div class="footer-redesign__detail">
+                <div class="footer-redesign__eyebrow">Halo Lab EU</div>
+                <div>Warsaw, Poland<br>Cambridge Innovation Center, Chmielna 73, 00-801</div>
+              </div>
+              <div class="footer-redesign__detail">
+                <div class="footer-redesign__eyebrow">Halo Lab US</div>
+                <div>Boston, USA<br>CIC Boston, 50 Milk St 16th floor, MA 02109</div>
+              </div>
+              <div class="footer-redesign__detail">
+                <div class="footer-redesign__eyebrow">Drop us a line</div>
+                <a href="mailto:inquiry@halo-lab.com" data-footer-roll="inquiry@halo-lab.com"><span>inquiry@halo-lab.com</span></a>
+              </div>
+            </div>
+
+            <div class="footer-redesign__services">
+              <div>
+                <div class="footer-redesign__eyebrow">Core services</div>
+                <a href="https://www.halo-lab.com/services/design/ui-ux-design" data-footer-roll="UI/UX Design"><span>UI/UX Design</span></a>
+                <a href="https://www.halo-lab.com/services/branding" data-footer-roll="Branding"><span>Branding</span></a>
+                <a href="https://www.halo-lab.com/services/design/web-design" data-footer-roll="Web Design"><span>Web Design</span></a>
+                <a href="https://www.halo-lab.com/services/development/web-development" data-footer-roll="Web Development"><span>Web Development</span></a>
+                <a href="https://www.halo-lab.com/services/development/mobile-app-development" data-footer-roll="Mobile Development"><span>Mobile Development</span></a>
+                <a href="https://www.halo-lab.com/services/product-discovery" data-footer-roll="Product Discovery"><span>Product Discovery</span></a>
+              </div>
+              <div>
+                <div class="footer-redesign__eyebrow">Core industries</div>
+                <a href="https://www.halo-lab.com/healthcare" data-footer-roll="Healthcare"><span>Healthcare</span></a>
+                <span class="footer-redesign__industry">Fintech <em>coming soon</em></span>
+              </div>
+            </div>
+
+            <nav class="footer-redesign__nav" aria-label="Footer navigation">
+              <a href="https://www.halo-lab.com/projects" data-footer-roll="Projects"><span>Projects</span></a>
+              <a href="https://www.halo-lab.com/opensource" data-footer-roll="Open Source"><span>Open Source</span></a>
+              <a href="https://www.halo-lab.com/referral-program" data-footer-roll="Referral Program"><span>Referral Program</span></a>
+              <a data-hover-prevent-responsive="" data-hover="" href="https://www.halo-lab.com/services/dedicated-team" class="footer-nav__link w-inline-block hide"><span>Dedicated team</span></a>
+              <a href="https://www.halo-lab.com/pricing" data-footer-roll="Calculator"><span>Calculator</span></a>
+              <a href="https://www.halo-lab.com/about-us" data-footer-roll="About us"><span>About us</span></a>
+              <a href="https://www.halo-lab.com/blog" data-footer-roll="Blog"><span>Blog</span></a>
+              <a href="https://www.halo-lab.com/contacts" data-footer-roll="Contacts"><span>Contacts</span></a>
+              <a href="https://www.halo-lab.com/faq" data-footer-roll="FAQ"><span>FAQ</span></a>
+              <a href="https://www.halo-lab.com/reviews" data-footer-roll="Reviews"><span>Reviews</span></a>
+            </nav>
+
+            <div class="footer-redesign__aside">
+              <div class="form-wrapper mod--footer w-form footer-redesign__form-wrapper">
+              <form method="get" name="wf-form-Subscription-footer" data-name="Subscription footer" data-success-hide="" target="form-subs" id="wf-form-Subscription-footer" class="form footer-redesign__form" data-wf-page-id="65e02e1378aeac8c4c4d9bc3" data-wf-element-id="cdeddecc-b995-497a-639b-0edd64cdc736">
+                <label for="Subscription-footer-Email-redesign">Stay in the loop:</label>
+                <div data-input-invalid="" class="footer-redesign__input input-wrap mod--footer">
+                  <span class="footer-redesign__floating-label form__label active" aria-hidden="true">Your email address</span>
+                  <input class="input mod--footer w-input" maxlength="256" name="Email" data-name="Email" data-input-anim="" placeholder=" " type="email" id="Subscription-footer-Email-redesign" required>
+                  <div data-submit-anim="" class="form__submit-result anim">
+                    <div class="form__submit-result-text bg-color-dark">Thank you for subscribing!</div>
+                  </div>
+                  <div class="form__label-invalid is-subs anim">Please, enter a valid email</div>
+                  <div data-hover="" data-submit-wrap="" class="form-submit-wrap mod--form-subs footer-redesign__submit">
+                    <div data-hover-elem="" class="button__icons mod--footer-form">
+                      <div data-hover-elem="" class="button__icon-anim">
+                        <div class="icon-small w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%"><path d="M2.667 3.418a.587.587 0 0 0-.583.583v8c0 .32.264.584.583.584h10.667c.32 0 .583-.265.583-.584v-8a.587.587 0 0 0-.583-.583H2.667Zm-2.083.583c0-1.147.936-2.083 2.083-2.083h10.667c1.148 0 2.083.936 2.083 2.083v8a2.087 2.087 0 0 1-2.083 2.084H2.667A2.087 2.087 0 0 1 .584 12v-8Z"></path><path d="M.72 3.57a.75.75 0 0 1 1.044-.184L8.001 7.75l6.236-4.365a.75.75 0 1 1 .86 1.228L8.431 9.281a.75.75 0 0 1-.86 0L.904 4.614A.75.75 0 0 1 .72 3.57Z"></path></svg></div>
+                        <div class="icon-small is-absolute text-color-white w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%"><path d="M2.667 3.418a.587.587 0 0 0-.583.583v8c0 .32.264.584.583.584h10.667c.32 0 .583-.265.583-.584v-8a.587.587 0 0 0-.583-.583H2.667Zm-2.083.583c0-1.147.936-2.083 2.083-2.083h10.667c1.148 0 2.083.936 2.083 2.083v8a2.087 2.087 0 0 1-2.083 2.084H2.667A2.087 2.087 0 0 1 .584 12v-8Z"></path><path d="M.72 3.57a.75.75 0 0 1 1.044-.184L8.001 7.75l6.236-4.365a.75.75 0 1 1 .86 1.228L8.431 9.281a.75.75 0 0 1-.86 0L.904 4.614A.75.75 0 0 1 .72 3.57Z"></path></svg></div>
+                      </div>
+                      <div data-hover-elem="" class="button__bg"></div>
+                      <input type="submit" aria-label="Subscribe" data-wait=" " class="form-submit is-absolute w-button" value=" ">
+                      <div data-submit-anim="" class="submit__checked anim">
+                        <div data-submit-anim="" class="submit__checked-anim mod--footer anim"><img loading="eager" src="live/images/icon-сkeck.svg" alt="" class="submit__checked-icon mod--footer"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </form>
+              <div class="w-form-done"><div>Thank you! Your submission has been received!</div></div>
+              <div class="form-error w-form-fail"><div>Oops! Something went wrong while submitting the form.</div></div>
+              </div>
+              <div class="footer-redesign__socials">
+                <div class="footer-redesign__eyebrow">Follow us here:</div>
+                <div class="social">
+                  <a data-hover="prevent-responsive" href="https://www.linkedin.com/company/halolabteam" target="_blank" aria-label="LinkedIn" class="social__link w-inline-block">
+                    <div data-hover-elem="" class="button__icon-anim">
+                      <div class="icon-regular size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path d="M8.155 18.402h-3.2v-9.6h3.2v9.6Zm-1.6-10.88a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2Zm13.12 10.88H16.6V13.73c0-1.114-.021-2.547-1.6-2.547-1.602 0-1.848 1.213-1.848 2.467v4.752h-3.076V8.795h2.953v1.313h.042c.41-.755 1.415-1.551 2.912-1.551 3.117 0 3.693 1.99 3.693 4.576v5.27Z"></path>
+                        </svg></div>
+                      <div class="icon-regular is-absolute is-size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path d="M8.155 18.402h-3.2v-9.6h3.2v9.6Zm-1.6-10.88a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2Zm13.12 10.88H16.6V13.73c0-1.114-.021-2.547-1.6-2.547-1.602 0-1.848 1.213-1.848 2.467v4.752h-3.076V8.795h2.953v1.313h.042c.41-.755 1.415-1.551 2.912-1.551 3.117 0 3.693 1.99 3.693 4.576v5.27Z"></path>
+                        </svg></div>
+                    </div>
+                    <div data-hover-elem="" class="button__bg mod--linkedin"></div>
+                  </a>
+                  <a data-hover="prevent-responsive" href="https://www.instagram.com/halolabteam/" target="_blank" aria-label="Instagram" class="social__link w-inline-block">
+                    <div data-hover-elem="" class="button__icon-anim">
+                      <div class="icon-regular size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path fill-rule="evenodd" d="M7.986 2.398h8.028c3.073 0 5.586 2.447 5.586 5.437v8.326c0 2.99-2.513 5.437-5.586 5.437H7.986c-3.071 0-5.586-2.447-5.586-5.437V7.835c0-2.99 2.515-5.437 5.586-5.437Zm-2.9 16.59a4.143 4.143 0 0 0 2.9 1.176h8.03a4.142 4.142 0 0 0 2.901-1.176 3.922 3.922 0 0 0 1.209-2.825V7.836c0-1.061-.43-2.064-1.209-2.823a4.144 4.144 0 0 0-2.902-1.178H7.987c-1.092 0-2.12.42-2.901 1.178a3.923 3.923 0 0 0-1.21 2.823v8.327c.001 1.062.431 2.067 1.21 2.825ZM16.149 6.7c0-.674.561-1.22 1.252-1.22.692 0 1.252.546 1.252 1.22 0 .673-.56 1.216-1.252 1.216-.69 0-1.252-.543-1.252-1.216ZM6.74 11.925c0-2.842 2.367-5.146 5.286-5.146 2.92 0 5.287 2.304 5.287 5.146s-2.368 5.146-5.287 5.146-5.286-2.304-5.286-5.146Zm1.8.003c0 1.861 1.55 3.371 3.463 3.371 1.91 0 3.46-1.51 3.46-3.371 0-1.86-1.55-3.368-3.46-3.368-1.913 0-3.463 1.508-3.463 3.368Z" clip-rule="evenodd"></path>
+                        </svg></div>
+                      <div class="icon-regular is-absolute is-size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path fill-rule="evenodd" d="M7.986 2.398h8.028c3.073 0 5.586 2.447 5.586 5.437v8.326c0 2.99-2.513 5.437-5.586 5.437H7.986c-3.071 0-5.586-2.447-5.586-5.437V7.835c0-2.99 2.515-5.437 5.586-5.437Zm-2.9 16.59a4.143 4.143 0 0 0 2.9 1.176h8.03a4.142 4.142 0 0 0 2.901-1.176 3.922 3.922 0 0 0 1.209-2.825V7.836c0-1.061-.43-2.064-1.209-2.823a4.144 4.144 0 0 0-2.902-1.178H7.987c-1.092 0-2.12.42-2.901 1.178a3.923 3.923 0 0 0-1.21 2.823v8.327c.001 1.062.431 2.067 1.21 2.825ZM16.149 6.7c0-.674.561-1.22 1.252-1.22.692 0 1.252.546 1.252 1.22 0 .673-.56 1.216-1.252 1.216-.69 0-1.252-.543-1.252-1.216ZM6.74 11.925c0-2.842 2.367-5.146 5.286-5.146 2.92 0 5.287 2.304 5.287 5.146s-2.368 5.146-5.287 5.146-5.286-2.304-5.286-5.146Zm1.8.003c0 1.861 1.55 3.371 3.463 3.371 1.91 0 3.46-1.51 3.46-3.371 0-1.86-1.55-3.368-3.46-3.368-1.913 0-3.463 1.508-3.463 3.368Z" clip-rule="evenodd"></path>
+                        </svg></div>
+                    </div>
+                    <div data-hover-elem="" class="button__bg mod--instagram"></div>
+                  </a>
+                  <a data-hover="prevent-responsive" href="https://dribbble.com/halolab" target="_blank" aria-label="Dribbble" class="social__link w-inline-block">
+                    <div data-hover-elem="" class="button__icon-anim">
+                      <div class="icon-regular size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path fill-rule="evenodd" d="M2.398 12.01c0-5.295 4.308-9.6 9.6-9.6 5.293 0 9.6 4.305 9.6 9.6 0 5.292-4.307 9.597-9.6 9.597-5.292 0-9.6-4.305-9.6-9.598Zm7.679-7.96c.224.304 1.715 2.33 3.058 4.802 2.917-1.094 4.151-2.753 4.298-2.964a8.168 8.168 0 0 0-5.435-2.066c-.662 0-1.305.081-1.921.228Zm-1.564.553a8.222 8.222 0 0 0-4.54 5.74h.121c.721 0 3.892-.051 7.46-1a52.062 52.062 0 0 0-3.04-4.74Zm5.8 6.656c.061.14.12.28.178.421 2.73-.343 5.44.207 5.71.266a8.156 8.156 0 0 0-1.852-5.107c-.173.234-1.545 1.994-4.579 3.232.191.39.374.786.544 1.188Zm-2.084-.656C8.6 11.688 5.067 11.77 4.06 11.77c-.13 0-.217-.002-.258-.002-.002.085-.002.167-.002.25 0 2.108.797 4.031 2.107 5.482.185-.316 2.437-4.042 6.665-5.407.106-.037.215-.07.321-.099a25.159 25.159 0 0 0-.664-1.391Zm2.755 2.368c1.074 2.948 1.51 5.346 1.595 5.845a8.22 8.22 0 0 0 3.514-5.494c-.283-.09-2.54-.762-5.109-.351Zm-8.02 5.518a8.175 8.175 0 0 0 5.034 1.731 8.188 8.188 0 0 0 3.205-.65c-.123-.72-.6-3.227-1.751-6.218l-.054.018c-4.626 1.612-6.286 4.818-6.434 5.12Z" clip-rule="evenodd"></path>
+                        </svg></div>
+                      <div class="icon-regular is-absolute is-size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path fill-rule="evenodd" d="M2.398 12.01c0-5.295 4.308-9.6 9.6-9.6 5.293 0 9.6 4.305 9.6 9.6 0 5.292-4.307 9.597-9.6 9.597-5.292 0-9.6-4.305-9.6-9.598Zm7.679-7.96c.224.304 1.715 2.33 3.058 4.802 2.917-1.094 4.151-2.753 4.298-2.964a8.168 8.168 0 0 0-5.435-2.066c-.662 0-1.305.081-1.921.228Zm-1.564.553a8.222 8.222 0 0 0-4.54 5.74h.121c.721 0 3.892-.051 7.46-1a52.062 52.062 0 0 0-3.04-4.74Zm5.8 6.656c.061.14.12.28.178.421 2.73-.343 5.44.207 5.71.266a8.156 8.156 0 0 0-1.852-5.107c-.173.234-1.545 1.994-4.579 3.232.191.39.374.786.544 1.188Zm-2.084-.656C8.6 11.688 5.067 11.77 4.06 11.77c-.13 0-.217-.002-.258-.002-.002.085-.002.167-.002.25 0 2.108.797 4.031 2.107 5.482.185-.316 2.437-4.042 6.665-5.407.106-.037.215-.07.321-.099a25.159 25.159 0 0 0-.664-1.391Zm2.755 2.368c1.074 2.948 1.51 5.346 1.595 5.845a8.22 8.22 0 0 0 3.514-5.494c-.283-.09-2.54-.762-5.109-.351Zm-8.02 5.518a8.175 8.175 0 0 0 5.034 1.731 8.188 8.188 0 0 0 3.205-.65c-.123-.72-.6-3.227-1.751-6.218l-.054.018c-4.626 1.612-6.286 4.818-6.434 5.12Z" clip-rule="evenodd"></path>
+                        </svg></div>
+                    </div>
+                    <div data-hover-elem="" class="button__bg mod--dribble"></div>
+                  </a>
+                  <a data-hover="prevent-responsive" href="https://www.behance.net/halolab" target="_blank" aria-label="Behance" class="social__link w-inline-block">
+                    <div data-hover-elem="" class="button__icon-anim">
+                      <div class="icon-regular size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path fill-rule="evenodd" d="M1.445 4.32h6.307c1.594.024 2.72.513 3.384 1.465.397.584.599 1.28.599 2.098 0 .838-.202 1.51-.605 2.023-.224.286-.556.547-.995.781.667.254 1.168.66 1.508 1.213.337.553.508 1.224.508 2.014 0 .814-.193 1.545-.582 2.191a3.77 3.77 0 0 1-.925 1.081 3.513 3.513 0 0 1-1.475.69 8.564 8.564 0 0 1-1.842.185H1.445V4.32Zm2.602 2.386v3.03h3.17c.57 0 1.029-.113 1.382-.34.354-.228.53-.63.53-1.206 0-.64-.232-1.064-.7-1.269-.404-.145-.917-.215-1.543-.215h-2.84Zm0 5.306v3.666h3.168c.566 0 1.007-.08 1.322-.243.573-.298.859-.873.859-1.715 0-.716-.279-1.205-.831-1.473-.312-.15-.746-.228-1.306-.235H4.047Zm10.898-5.34h5.592v-1.71h-5.592v1.71Zm-.621 2.366c.887-.937 2.037-1.406 3.452-1.406.84 0 1.597.158 2.27.475.672.317 1.228.82 1.666 1.503.398.604.654 1.305.771 2.1.07.469.095 1.14.082 2.018h-7.029c.038 1.02.374 1.734 1.008 2.146.387.252.852.382 1.392.382.577 0 1.042-.155 1.402-.467a2.22 2.22 0 0 0 .518-.7h2.579c-.07.603-.382 1.217-.936 1.837-.865.988-2.075 1.482-3.632 1.482a5.101 5.101 0 0 1-3.4-1.25c-.981-.832-1.472-2.19-1.472-4.066 0-1.762.443-3.112 1.329-4.054Zm1.944 1.363c-.354.39-.58.913-.671 1.573h4.347c-.047-.705-.269-1.239-.672-1.606-.402-.364-.902-.547-1.498-.547-.647 0-1.15.193-1.506.58Z" clip-rule="evenodd"></path>
+                        </svg></div>
+                      <div class="icon-regular is-absolute is-size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path fill-rule="evenodd" d="M1.445 4.32h6.307c1.594.024 2.72.513 3.384 1.465.397.584.599 1.28.599 2.098 0 .838-.202 1.51-.605 2.023-.224.286-.556.547-.995.781.667.254 1.168.66 1.508 1.213.337.553.508 1.224.508 2.014 0 .814-.193 1.545-.582 2.191a3.77 3.77 0 0 1-.925 1.081 3.513 3.513 0 0 1-1.475.69 8.564 8.564 0 0 1-1.842.185H1.445V4.32Zm2.602 2.386v3.03h3.17c.57 0 1.029-.113 1.382-.34.354-.228.53-.63.53-1.206 0-.64-.232-1.064-.7-1.269-.404-.145-.917-.215-1.543-.215h-2.84Zm0 5.306v3.666h3.168c.566 0 1.007-.08 1.322-.243.573-.298.859-.873.859-1.715 0-.716-.279-1.205-.831-1.473-.312-.15-.746-.228-1.306-.235H4.047Zm10.898-5.34h5.592v-1.71h-5.592v1.71Zm-.621 2.366c.887-.937 2.037-1.406 3.452-1.406.84 0 1.597.158 2.27.475.672.317 1.228.82 1.666 1.503.398.604.654 1.305.771 2.1.07.469.095 1.14.082 2.018h-7.029c.038 1.02.374 1.734 1.008 2.146.387.252.852.382 1.392.382.577 0 1.042-.155 1.402-.467a2.22 2.22 0 0 0 .518-.7h2.579c-.07.603-.382 1.217-.936 1.837-.865.988-2.075 1.482-3.632 1.482a5.101 5.101 0 0 1-3.4-1.25c-.981-.832-1.472-2.19-1.472-4.066 0-1.762.443-3.112 1.329-4.054Zm1.944 1.363c-.354.39-.58.913-.671 1.573h4.347c-.047-.705-.269-1.239-.672-1.606-.402-.364-.902-.547-1.498-.547-.647 0-1.15.193-1.506.58Z" clip-rule="evenodd"></path>
+                        </svg></div>
+                    </div>
+                    <div data-hover-elem="" class="button__bg mod--behance"></div>
+                  </a>
+                  <a data-hover="prevent-responsive" href="https://webflow.com/@halolabteam" target="_blank" aria-label="Webflow" class="social__link w-inline-block">
+                    <div data-hover-elem="" class="button__icon-anim">
+                      <div class="icon-regular size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path fill-rule="evenodd" d="m22.239 6-6.14 12h-5.765l2.569-4.973h-.116C10.667 15.778 7.506 17.589 3 18v-4.904s2.882-.17 4.577-1.952H3V6h5.144v4.23h.115L10.363 6h3.89v4.204h.115L16.549 6h5.69Z" clip-rule="evenodd"></path>
+                        </svg></div>
+                      <div class="icon-regular is-absolute is-size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path fill-rule="evenodd" d="m22.239 6-6.14 12h-5.765l2.569-4.973h-.116C10.667 15.778 7.506 17.589 3 18v-4.904s2.882-.17 4.577-1.952H3V6h5.144v4.23h.115L10.363 6h3.89v4.204h.115L16.549 6h5.69Z" clip-rule="evenodd"></path>
+                        </svg></div>
+                    </div>
+                    <div data-hover-elem="" class="button__bg mod--webflow"></div>
+                  </a>
+                  <a data-hover="prevent-responsive" href="https://github.com/Halo-Lab" target="_blank" aria-label="GitHub" class="social__link is-github w-inline-block">
+                    <div data-hover-elem="" class="button__icon-anim">
+                      <div class="icon-regular size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path d="M10.174 15.536c0-.787-.412-2.062-1.387-2.062-.975 0-1.388 1.275-1.388 2.062 0 .788.413 2.063 1.388 2.063.975 0 1.387-1.275 1.387-2.063ZM21.2 13.661c0-1.575-.45-3.075-1.462-4.312.187-.563.262-1.163.262-1.8 0-.788-.187-1.2-.525-1.95-1.687 0-2.775.337-4.05 1.35-.975-.263-2.025-.375-3.037-.375-1.088 0-2.213.15-3.3.375-1.313-1.013-2.4-1.35-4.088-1.35-.375.75-.562 1.162-.562 1.95 0 .637.112 1.237.3 1.837-1.05 1.2-1.538 2.7-1.538 4.275 0 1.2.188 2.475.75 3.563 1.463 2.887 5.625 2.775 8.438 2.775 2.812 0 6.712.075 8.137-2.775.525-1.125.675-2.363.675-3.563Zm-2.437 1.875c0 3.3-3 3.788-5.625 3.788h-1.838c-2.625 0-5.625-.488-5.625-3.788 0-1.65 1.013-3.075 2.775-3.075.713 0 1.388.113 2.1.225a12.755 12.755 0 0 0 3.375 0c.713-.112 1.388-.225 2.1-.225 1.763 0 2.738 1.425 2.738 3.075Zm-3.075-2.062c-.975 0-1.388 1.275-1.388 2.062 0 .788.413 2.063 1.388 2.063.937 0 1.35-1.275 1.35-2.063 0-.787-.413-2.062-1.35-2.062Z"></path>
+                        </svg></div>
+                      <div class="icon-regular is-absolute is-size-16-mobile w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                          <path d="M10.174 15.536c0-.787-.412-2.062-1.387-2.062-.975 0-1.388 1.275-1.388 2.062 0 .788.413 2.063 1.388 2.063.975 0 1.387-1.275 1.387-2.063ZM21.2 13.661c0-1.575-.45-3.075-1.462-4.312.187-.563.262-1.163.262-1.8 0-.788-.187-1.2-.525-1.95-1.687 0-2.775.337-4.05 1.35-.975-.263-2.025-.375-3.037-.375-1.088 0-2.213.15-3.3.375-1.313-1.013-2.4-1.35-4.088-1.35-.375.75-.562 1.162-.562 1.95 0 .637.112 1.237.3 1.837-1.05 1.2-1.538 2.7-1.538 4.275 0 1.2.188 2.475.75 3.563 1.463 2.887 5.625 2.775 8.438 2.775 2.812 0 6.712.075 8.137-2.775.525-1.125.675-2.363.675-3.563Zm-2.437 1.875c0 3.3-3 3.788-5.625 3.788h-1.838c-2.625 0-5.625-.488-5.625-3.788 0-1.65 1.013-3.075 2.775-3.075.713 0 1.388.113 2.1.225a12.755 12.755 0 0 0 3.375 0c.713-.112 1.388-.225 2.1-.225 1.763 0 2.738 1.425 2.738 3.075Zm-3.075-2.062c-.975 0-1.388 1.275-1.388 2.062 0 .788.413 2.063 1.388 2.063.937 0 1.35-1.275 1.35-2.063 0-.787-.413-2.062-1.35-2.062Z"></path>
+                        </svg></div>
+                    </div>
+                    <div data-hover-elem="" class="button__bg bg-color-white"></div>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="footer-redesign__badges footer-tech" aria-label="Awards and partnerships">
+              <a data-hover="" href="https://clutch.co/profile/halo-lab#summary" target="_blank" class="footer-tech__link w-inline-block"><img src="live/images/footer-label_clutch.svg" loading="lazy" alt="Clutch" class="footer-tech__img"><div class="footer-tech__text"><div class="button__overflow"><div data-hover-elem="" class="button__texts"><div class="button__text opacity-0">100+ REVIEWS</div><div class="button__text is-absolute">100+ REVIEWS</div></div></div></div></a>
+              <a data-hover="" href="https://www.goodfirms.co/company/halo-lab" target="_blank" class="footer-tech__link w-inline-block"><img src="live/images/footer-label_goodfirms.svg" loading="lazy" alt="GoodFirms" class="footer-tech__img"><div class="footer-tech__text"><div class="button__overflow"><div data-hover-elem="" class="button__texts"><div class="button__text opacity-0">Top web developer</div><div class="button__text is-absolute">Top web developer</div></div></div></div></a>
+              <a data-hover="" href="https://www.designrush.com/agency/profile/halo-lab" target="_blank" class="footer-tech__link w-inline-block"><img src="live/images/footer-label_designrush.svg" loading="lazy" alt="DesignRush" class="footer-tech__img"><div class="footer-tech__text"><div class="button__overflow"><div data-hover-elem="" class="button__texts"><div class="button__text opacity-0">Winners 2023-2024</div><div class="button__text is-absolute">Winners 2023-2024</div></div></div></div></a>
+              <a data-hover="" href="https://dribbble.com/halolab" target="_blank" class="footer-tech__link w-inline-block"><img src="live/images/footer-label_dribbble.svg" loading="lazy" alt="Dribbble" class="footer-tech__img"><div class="footer-tech__text"><div class="button__overflow"><div data-hover-elem="" class="button__texts"><div class="button__text opacity-0">Top worldwide</div><div class="button__text is-absolute">Top worldwide</div></div></div></div></a>
+              <a data-hover="" href="https://webflow.com/@halolabteam" target="_blank" class="footer-tech__link w-inline-block"><img src="live/images/footer-label_webflow.svg" loading="lazy" alt="Webflow" class="footer-tech__img"><div class="footer-tech__text"><div class="button__overflow"><div data-hover-elem="" class="button__texts"><div class="button__text opacity-0">Pro Partner</div><div class="button__text is-absolute">Pro Partner</div></div></div></div></a>
+              <a data-hover="" href="https://prismic.io/hire-a-developer/halo-lab" target="_blank" class="footer-tech__link w-inline-block"><img src="live/images/footer-label_prismic.svg" loading="lazy" alt="Prismic" class="footer-tech__img"><div class="footer-tech__text"><div class="button__overflow"><div data-hover-elem="" class="button__texts"><div class="button__text opacity-0">Pro Partner</div><div class="button__text is-absolute">Pro Partner</div></div></div></div></a>
+              <a data-hover="" href="https://www.sanity.io/agency-partners/halo-lab" target="_blank" class="footer-tech__link w-inline-block"><img src="live/images/footer-label_sanity.svg" loading="lazy" alt="Sanity" class="footer-tech__img"><div class="footer-tech__text"><div class="button__overflow"><div data-hover-elem="" class="button__texts"><div class="button__text opacity-0">Pro Partner</div><div class="button__text is-absolute">Pro Partner</div></div></div></div></a>
+            </div>
+          </div>
+          <div class="footer__dropdowns">
+            <div data-hover="false" data-delay="0" class="dropdown-inter mod--footer w-dropdown">
+              <div class="dropdown__toggle mod--footer w-dropdown-toggle">
+                <div class="dropdown__title-wrap">
+                  <div class="text-color-white">Show all services</div>
+                </div>
+                <div class="dropdown__icon-wrap">
+                  <div data-dropdown-plus="open-black" class="dropdown__icons">
+                    <div class="dropdown__icon is-open w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                        <path fill-rule="evenodd" d="M12 4a1 1 0 0 1 1 1v14a1 1 0 1 1-2 0V5a1 1 0 0 1 1-1Z" clip-rule="evenodd"></path>
+                        <path fill-rule="evenodd" d="M4 12a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1Z" clip-rule="evenodd"></path>
+                      </svg></div>
+                    <div class="dropdown__icon is-close w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                        <path fill-rule="evenodd" d="M4 12a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1Z" clip-rule="evenodd"></path>
+                      </svg></div>
+                  </div>
+                  <div class="button__bg bg-color-white"></div>
+                </div>
+              </div>
+              <nav class="dropdown__list is-inter w-dropdown-list">
+                <div class="dropdown__content mod--footer-serv">
+                  <div class="footer-serv__block">
+                    <div class="text-size-14 letter-spacing-005 text-style-allcaps">DESIGN</div>
+                    <ul role="list" class="footer-serv__list w-list-unstyled">
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/design/product-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Product Design</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/design/web-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Web Design</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/design/ui-ux-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">UI/UX Design</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/design/responsive-web-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Responsive Web Design</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/design/mobile-app-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Mobile App Design</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/design/landing-page-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Landing Website Design</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/saas/web-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Saas Website Design</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/branding" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Branding Services</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/design/web-redesign" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Website redesign</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/branding/rebranding" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Rebranding</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/branding/social-media-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Social Media Design</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/design/pitch-deck-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Pitch Deck Design</div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-serv__block">
+                    <div class="text-size-14 letter-spacing-005 text-style-allcaps">Development</div>
+                    <ul role="list" class="footer-serv__list w-list-unstyled">
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/development/product-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Product Development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/development/software-product-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Software Product Development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/development/web-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Web Development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/development/cms-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">CMS Development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/development/mvp-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">MVP development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/development/mobile-app-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Mobile app development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/development/back-end-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Back-end development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/development/front-end-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Front-end Development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/development/web-portal-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Web portal development</div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+            </div>
+            <div data-hover="false" data-delay="0" class="dropdown-inter mod--footer w-dropdown">
+              <div class="dropdown__toggle mod--footer w-dropdown-toggle">
+                <div class="dropdown__title-wrap">
+                  <div class="text-color-white">Show all technologies</div>
+                </div>
+                <div class="dropdown__icon-wrap">
+                  <div data-dropdown-plus="open-black" class="dropdown__icons">
+                    <div class="dropdown__icon is-open w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                        <path fill-rule="evenodd" d="M12 4a1 1 0 0 1 1 1v14a1 1 0 1 1-2 0V5a1 1 0 0 1 1-1Z" clip-rule="evenodd"></path>
+                        <path fill-rule="evenodd" d="M4 12a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1Z" clip-rule="evenodd"></path>
+                      </svg></div>
+                    <div class="dropdown__icon is-close w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                        <path fill-rule="evenodd" d="M4 12a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1Z" clip-rule="evenodd"></path>
+                      </svg></div>
+                  </div>
+                  <div class="button__bg bg-color-white"></div>
+                </div>
+              </div>
+              <nav class="dropdown__list is-inter w-dropdown-list">
+                <div class="dropdown__content mod--footer-serv">
+                  <div class="footer-serv__block">
+                    <div class="text-size-14 letter-spacing-005 text-style-allcaps">Back-end/Front-end</div>
+                    <ul role="list" class="footer-serv__list w-list-unstyled">
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/technologies/node-js-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Node JS</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/technologies/react-js-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">React JS</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/technologies/next-js-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Next JS</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/technologies/vue-js-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Vue JS</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/technologies/gatsby-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Gatsby</div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-serv__block">
+                    <div class="text-size-14 letter-spacing-005 text-style-allcaps">cms</div>
+                    <ul role="list" class="footer-serv__list w-list-unstyled">
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/technologies/prismic-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Prismic</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/technologies/sanity-cms-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Sanity</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/technologies/webflow-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Webflow</div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-serv__block">
+                    <div class="text-size-14 letter-spacing-005 text-style-allcaps">Cloud</div>
+                    <ul role="list" class="footer-serv__list w-list-unstyled">
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/technologies/aws-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">AWS</div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+            </div>
+            <div data-hover="false" data-delay="0" class="dropdown-inter mod--footer w-dropdown">
+              <div class="dropdown__toggle mod--footer w-dropdown-toggle">
+                <div class="dropdown__title-wrap">
+                  <div class="text-color-white">Show all industries</div>
+                </div>
+                <div class="dropdown__icon-wrap">
+                  <div data-dropdown-plus="open-black" class="dropdown__icons">
+                    <div class="dropdown__icon is-open w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                        <path fill-rule="evenodd" d="M12 4a1 1 0 0 1 1 1v14a1 1 0 1 1-2 0V5a1 1 0 0 1 1-1Z" clip-rule="evenodd"></path>
+                        <path fill-rule="evenodd" d="M4 12a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1Z" clip-rule="evenodd"></path>
+                      </svg></div>
+                    <div class="dropdown__icon is-close w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                        <path fill-rule="evenodd" d="M4 12a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1Z" clip-rule="evenodd"></path>
+                      </svg></div>
+                  </div>
+                  <div class="button__bg bg-color-white"></div>
+                </div>
+              </div>
+              <nav class="dropdown__list is-inter w-dropdown-list">
+                <div class="dropdown__content mod--footer-serv">
+                  <div class="footer-serv__block">
+                    <div class="text-size-14 letter-spacing-005 text-style-allcaps">Healthcare</div>
+                    <ul role="list" class="footer-serv__list w-list-unstyled">
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/healthcare/software-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Healthcare software development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/healthcare/app-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Healthcare app development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/healthcare/ui-ux-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Healthcare UI/UX design</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/healthcare/patient-app-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Medical apps for patients</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/healthcare/software-testing" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Healthcare software testing </div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/healthcare/telemedicine-app-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Telemedicine app development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/healthcare/web-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Healthcare website design</div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-serv__block">
+                    <div class="text-size-14 letter-spacing-005 text-style-allcaps">Education</div>
+                    <ul role="list" class="footer-serv__list w-list-unstyled">
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/education/app-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Education app development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/education/lms-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">LMS development services</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/education/elearning-app-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">E-learning application development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/education/portal-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Education portals development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/education/school-management-software-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">School management software</div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-serv__block">
+                    <div class="text-size-14 letter-spacing-005 text-style-allcaps">Finance</div>
+                    <ul role="list" class="footer-serv__list w-list-unstyled">
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/fintech/web-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Web design for financial services</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/fintech/mobile-banking-app-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Banking apps development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/fintech/payment-app-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Payment app development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/fintech/payment-integration" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Payment integration services</div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-serv__block">
+                    <div class="text-size-14 letter-spacing-005 text-style-allcaps">Transportation and Logistics</div>
+                    <ul role="list" class="footer-serv__list w-list-unstyled">
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/logistics/software-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Transportation software development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/logistics/app-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Logistics app development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/logistics/web-design" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Logistics web design</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/logistics/transportation-management-software" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Transportation management software</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/logistics/supply-chain-software-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">Supply chain software development </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-serv__block">
+                    <div class="text-size-14 letter-spacing-005 text-style-allcaps">Machine Learning &amp; AI</div>
+                    <ul role="list" class="footer-serv__list w-list-unstyled">
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/ai/ai-integration" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">AI integration services</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/ai/chatbot-development" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">AI chatbot development</div>
+                        </a>
+                      </li>
+                      <li class="footer-serv__list-item">
+                        <a data-link-underline="" data-hover="" href="https://www.halo-lab.com/services/ai/chatgpt-integration" class="footer__link w-inline-block">
+                          <div data-button-text="" class="button__txt">ChatGPT integration</div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+            </div>
+          </div>
+          <div class="footer-terms__links">
+            <div class="footer-terms__reserved">© Halo Lab. All rights reserved</div>
+            <div href="#policy" data-remodal-target="cookie" data-hover="" data-link-underline="" class="footer__link mod--terms is--cookies">
+              <div data-button-text="" class="button__txt">Manage cookies</div>
+            </div>
+            <a href="https://www.halo-lab.com/cookie-policy#halo-lab-website-terms-of-use" data-link-underline="" data-hover="" class="footer__link mod--terms w-inline-block">
+              <div data-button-text="" class="button__txt">Terms and Conditions</div>
+            </a>
+            <a href="https://www.halo-lab.com/cookie-policy#halo-lab-privacy-policy" data-link-underline="" data-hover="" class="footer__link mod--terms w-inline-block">
+              <div data-button-text="" class="button__txt">Privacy Policy</div>
+            </a>
+            <div class="footer-terms__line"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div data-anim-load-fadein="" class="cursor-fixed pointer-events-off">
+        <div class="cursor-move">
+          <div data-cursor-works="" class="cursor-icons active">
+            <div data-cursor-icon="arrow" class="icon-regular w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                <path fill-rule="evenodd" d="M18.707 5.293a1 1 0 0 1 0 1.414l-12 12a1 1 0 0 1-1.414-1.414l12-12a1 1 0 0 1 1.414 0Z" clip-rule="evenodd"></path>
+                <path fill-rule="evenodd" d="M8 6a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v9a1 1 0 1 1-2 0V7H9a1 1 0 0 1-1-1Z" clip-rule="evenodd"></path>
+              </svg></div>
+            <div data-cursor-icon="drag" class="icon-regular hide w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                <path d="M6.493 6.492a1 1 0 0 1 1.414 1.414L3.814 12l4.093 4.093a1 1 0 1 1-1.414 1.414l-4.8-4.8a1 1 0 0 1 0-1.414zm9.6 0a1 1 0 0 1 1.414 0l4.8 4.8a1 1 0 0 1 0 1.414l-4.8 4.8a1 1 0 1 1-1.414-1.414l4.093-4.093-4.093-4.093a1 1 0 0 1 0-1.414"></path>
+              </svg></div>
+            <p data-cursor-icon="text" class="hide">View</p>
+            <div data-cursor-bg="" class="cursor-bg"></div>
+          </div>
+        </div>
+      </div>
+      <div class="modals">
+        <div data-remodal-id="error" class="remodal is--global">
+          <div class="remodal__container mod--error">
+            <div class="remodal__close">
+              <div data-hover-elem="" data-hover="prevent-responsive" data-remodal-action="close" class="button-close is--black active">
+                <div class="button-close__icon w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%">
+                    <path fill-rule="evenodd" d="M18.895 5.106a1 1 0 0 1 0 1.414L6.52 18.894a1 1 0 0 1-1.414-1.414L17.48 5.106a1 1 0 0 1 1.415 0Z" clip-rule="evenodd"></path>
+                    <path fill-rule="evenodd" d="M5.105 5.106a1 1 0 0 1 1.415 0L18.894 17.48a1 1 0 0 1-1.414 1.414L5.105 6.52a1 1 0 0 1 0-1.414Z" clip-rule="evenodd"></path>
+                  </svg></div>
+                <div data-hover-elem="" class="button__bg bg-color-black active"></div>
+              </div>
+            </div><img src="live/images/form-error_laptop.webp" loading="lazy" alt="" class="error__video">
+            <div class="heading-6 mod--modal-error">Hmm...something went wrong. Please <span class="text-style-nowrap">try again <strong class="emoji-pray is-h6"> </strong></span></div>
+            <div href="#hero" data-remodal-action="close" data-hover="" class="button">
+              <div data-button-text="" class="button__txt">SEND AGAIN</div>
+              <div data-hover-elem="" class="button__icons is-white">
+                <div data-hover-elem="" class="button__icon-anim">
+                  <div data-hover-elem="" class="icon-small w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+                      <path fill-rule="evenodd" d="M14.666 1.668a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-4a1 1 0 1 1 0-2h3v-3a1 1 0 0 1 1-1Z" clip-rule="evenodd"></path>
+                      <path fill-rule="evenodd" d="M10.873 4.466a5 5 0 1 0 1.178 5.2 1 1 0 0 1 1.886.666 7 7 0 1 1-1.66-7.291l3.076 2.897a1 1 0 1 1-1.371 1.456l-3.087-2.907a1.034 1.034 0 0 1-.022-.021Z" clip-rule="evenodd"></path>
+                    </svg></div>
+                  <div data-hover-elem="" class="icon-small is-absolute w-embed"><svg aria-hidden="true" role="img" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" width="100%" height="100%">
+                      <path fill-rule="evenodd" d="M14.666 1.668a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-4a1 1 0 1 1 0-2h3v-3a1 1 0 0 1 1-1Z" clip-rule="evenodd"></path>
+                      <path fill-rule="evenodd" d="M10.873 4.466a5 5 0 1 0 1.178 5.2 1 1 0 0 1 1.886.666 7 7 0 1 1-1.66-7.291l3.076 2.897a1 1 0 1 1-1.371 1.456l-3.087-2.907a1.034 1.034 0 0 1-.022-.021Z" clip-rule="evenodd"></path>
+                    </svg></div>
+                </div>
+                <div data-hover-elem="" class="button__bg"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+</div></footer></div><dialog class="c-viewer" aria-label="Project presentation"><div class="c-viewer-bar"><span id="c-slide-title">WealthTrace</span><button id="c-close" aria-label="Close presentation">Close</button></div><img id="c-slide" src="assets/wealthtrace-hero.avif" alt="WealthTrace dashboard"><div class="c-viewer-bar"><button id="c-prev">Previous</button><span id="c-count" aria-live="polite"></span><button id="c-next">Next</button></div></dialog><script src="live/js/vendor/jquery-3.7.1.min.js"></script><script src="original/header-services-menu.js"></script><script src="original/header-submenu.js"></script><script src="live/js/pages/project-new-richtext.js"></script><script src="live/js/pages/detail-project1.js"></script><script src="live/js/pages/project-new-related.js"></script><script src="script.js"></script></body></html>
