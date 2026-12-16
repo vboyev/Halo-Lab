@@ -99,24 +99,19 @@ figure{height:7rem;align-content:center}
 }
 .outcome a{display:none}
 .launch .outcome a{display:inline-block}
-.launch strong{font-size:2rem;letter-spacing:-.035em;transform:none;font-weight:500}
-.launch figure{font-size:var(--small);line-height:1.5;color:#50506a}
-.launch-copy h2{width:100%;font-size:2.5rem;letter-spacing:-.035em}
-.launch-copy p{max-width:32rem;font-size:1rem}
+label svg+svg,.launch label svg:first-child,.launch .caption{display:none}
+.launch label svg+svg{display:block}
+.launch strong{font-size:1.625rem;letter-spacing:-.03em;line-height:1.12;transform:none;font-weight:500;text-wrap:balance}
+.launch figure{font-size:var(--small);line-height:1.5;color:#50506a;height:auto;max-height:none}
+.launch .outcome a{font-size:.75rem;letter-spacing:.04em;font-weight:500}
 @media(max-width:991px){
- .launch-copy h2{font-size:1.75rem}
- .launch-copy p{font-size:.875rem}
- .launch strong{font-size:1.5rem}
+ .launch strong{font-size:1.25rem}
 }
 @media(max-width:767px){
- .launch .copies{grid-row:1/4;grid-column:1}
- .launch b{grid-area:1/1}
- .launch footer{grid-area:3/1}
+ aside{min-height:12rem}
  .launch aside{grid-template-columns:1fr}
- .launch figure{grid-area:2/1;height:auto}
+ .launch figure{grid-area:2/1;line-height:1.35}
  .launch .outcome{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
- .launch .caption{display:none}
- .launch strong{font-size:1.125rem}
- .launch .outcome a{margin:0;white-space:nowrap;font-size:.75rem;padding:.625rem .875rem}
+ .launch strong{font-size:1rem}
+ .launch .outcome a{margin:0;white-space:nowrap;font-size:.625rem;padding:.625rem .75rem}
 }
-@media(max-width:767px){aside{min-height:12rem}}
