@@ -129,3 +129,20 @@ nav{align-items:center}
  .ticks{height:.5rem;width:1.5px;margin-inline:.45rem;
  box-shadow:-.45rem 0,-.15rem 0,.15rem 0,.45rem 0}
 }
+.team{display:none}
+.launch .team{display:flex;align-items:center;margin-top:.5rem}
+.team img{position:static;transform:none;z-index:auto;width:2.75rem;height:2.75rem;border-radius:50%;object-fit:cover;background:#eeeaff;border:2px solid #eeeaff}
+.team img+img{margin-left:-.625rem}
+.launch figure{margin:0 0 .5rem}
+.launch .outcome{border-top:1px solid rgb(2 2 30 / 14%);padding-top:1.25rem}
+@media(max-width:991px){
+ .team img{width:2rem;height:2rem}
+ .launch .outcome{padding-top:.75rem}
+}
+@media(max-width:767px){
+ .launch aside{grid-template-columns:1fr auto;gap:.4rem}
+ .launch .team{margin:0}
+ .team img{width:1.625rem;height:1.625rem}
+ .launch figure{grid-column:1/-1;margin:0}
+ .launch .outcome{padding-top:.625rem}
+}
