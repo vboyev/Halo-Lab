@@ -117,3 +117,15 @@ label svg+svg,.launch label svg:first-child,.launch .caption{display:none}
  .launch strong{font-size:.875rem}
  .launch .outcome a{margin:0;white-space:nowrap;font-size:.625rem;padding:.625rem .75rem}
 }
+nav{align-items:center}
+.ticks{
+ flex:none;width:.125rem;height:1.25rem;border-radius:1rem;
+ color:#55556b;background:transparent;margin-inline:1.125rem;
+ box-shadow:-1.125rem 0,-.375rem 0,.375rem 0,1.125rem 0;
+}
+.ticks.passed{color:#aaaabd}
+@media(max-width:991px){
+ nav{gap:.125rem}
+ .ticks{height:.625rem;width:1.5px;margin-inline:.45rem;
+ box-shadow:-.45rem 0,-.15rem 0,.15rem 0,.45rem 0}
+}

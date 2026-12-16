@@ -53,7 +53,7 @@ a{display:inline-block;color:white;background:#3719ca;border-radius:30px;padding
 @media(max-width:767px){
 main{padding:24px 16px;gap:18px}article{grid-template-columns:1fr;border-radius:20px}section{min-height:310px;padding:20px}b{width:34px;height:34px}p{font-size:14px;max-width:68%;margin:12px 0 0}img,.solo img{width:38%;right:-4%}aside{display:grid;grid-template-columns:1fr 42%;align-items:center;padding:22px 20px;gap:12px}figure{grid-area:1/2/3;margin:0}figure div{padding:9px 5px;font-size:11px}label{font-size:14px;gap:6px}i{width:34px;height:34px}strong{font-size:32px}.solo section{min-height:450px}}
 </style>
-<link rel="stylesheet" href="layout.css?v=cta20">
+<link rel="stylesheet" href="layout.css?v=ticks">
 <main><header><small>Our design process</small><h1>From ideas to dev-ready designs</h1></header><article aria-live=polite></article><nav aria-label="Design stages"></nav></main>
 <script src="acceleration.js?v=human-led"></script><script src=data.js></script><script>
 const card=document.querySelector('article'),nav=document.querySelector('nav')
@@ -63,6 +63,12 @@ steps.forEach(([name],n)=>{
  button.textContent=name
  button.dataset.num=n+1
  button.onclick=()=>show(n)
+ if(n){
+  const ticks=document.createElement('span')
+  ticks.className='ticks'
+  ticks.setAttribute('aria-hidden','true')
+  nav.append(ticks)
+ }
  nav.append(button)
 })
 // Keep both panels mounted. Overlapping layers reserve the tallest step.
@@ -87,7 +93,9 @@ function show(n){
  layers.forEach(({img,copy},i)=>{
   copy.style.visibility=i===n?'visible':'hidden'
   img.style.visibility=copy.style.visibility
-  nav.children[i].setAttribute('aria-current',i===n)
+  const tab=nav.querySelectorAll('button')[i]
+  tab.setAttribute('aria-current',i===n)
+  if(i)tab.previousElementSibling.classList.toggle('passed',i<=n)
  })
  const ai=acceleration[n]
  card.classList.toggle('launch',n===4)
