@@ -75,7 +75,7 @@ steps.forEach(([name],n)=>{
 })
 // Keep both panels mounted. Overlapping layers reserve the tallest step.
 card.innerHTML=`<section><b></b><div class="copies"></div><footer><span></span></footer></section>
- <aside><label><i><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path fill="#6036dd" d="M14 1 3 14h8l-1 9 11-14h-8z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#6036dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke-width="3"/></svg></i><span>AI Acceleration</span></label><div class="team"><span><img src="branding-hero-avatar-01.avif" alt=""></span><span><img src="team-right-beige.avif" alt=""></span></div><figure></figure><div class="outcome"><div class="caption"></div><strong></strong><a href="https://www.halo-lab.com/contacts">GET IN TOUCH</a></div></aside>`
+ <aside><label><i><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path fill="#6036dd" d="M14 1 3 14h8l-1 9 11-14h-8z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#6036dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke-width="3"/></svg></i><span>AI Acceleration</span></label><div class="team"><span><img src="branding-hero-avatar-01.avif" alt=""></span><span><img src="team-right-sand.avif" alt=""></span></div><figure></figure><div class="outcome"><div class="caption"></div><strong></strong><a href="https://www.halo-lab.com/contacts">GET IN TOUCH</a></div></aside>`
 const panel=card.querySelector('section')
 const layers=steps.map(([title,description,phase,image],n)=>{
  const img=new Image()
