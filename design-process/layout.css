@@ -1,0 +1,93 @@
+/* Halo global-styles.css and mobile-layout-2026.css */
+html{font-size:1rem}
+@media(min-width:1801px){html{font-size:1.25rem}}
+@media(min-width:992px) and (max-width:1800px){html{font-size:1.1vw}}
+@media(min-width:480px) and (max-width:991px){html{font-size:calc(.3rem + 1.5vw)}}
+@media(min-width:320px) and (max-width:479px){html{font-size:5vw}}
+body{
+ --page:1.25rem;--heading:3.5rem;--label:1.375rem;--label-gap:1rem;--heading-gap:4rem;
+ --pad:2rem;--radius:.75rem;--circle:2.5rem;--title:1.5rem;--small:.875rem;
+ background:#02021e;font-size:1rem;letter-spacing:normal;padding-inline:var(--page)
+}
+main{max-width:82rem;padding:2rem 0;gap:0}
+header{text-align:center;margin-bottom:var(--heading-gap)}
+small{font:italic var(--label)/1.4 "Instrument Serif",serif;opacity:.6;letter-spacing:.04ch;display:block}
+h1{font:600 var(--heading)/1.1 Suisse,Arial,sans-serif;margin:var(--label-gap) auto 0;letter-spacing:-.02ch;text-wrap:balance}
+article{width:100%;max-width:67.375rem;align-self:center;grid-template-columns:minmax(0,2.076fr) minmax(0,1fr);min-height:25.375rem;border-radius:var(--radius);color:#02021e}
+article.solo{max-width:45.625rem;grid-template-columns:1fr}
+section,aside{padding:var(--pad);min-width:0;overflow:hidden}
+b,i{width:var(--circle);height:var(--circle);flex:none;font-size:1.125rem}
+i svg{width:50%;height:50%}
+.copy{padding-block:1rem}
+h2{font:400 var(--title)/1.2 Suisse,Arial,sans-serif;letter-spacing:-.02ch}
+p,.caption,footer,label,figure div{font-size:var(--small);line-height:1.6}
+p,.caption{color:rgb(2 2 30 / 60%)}
+p{margin-top:.75rem}
+footer,footer span{gap:.25rem}
+footer span:before{width:1.5rem;height:1.5rem}
+footer:before{font-size:1rem}
+label{gap:.5rem}
+figure{gap:.625rem;margin:.75rem 0}
+figure div{padding:.75rem;border-radius:.5rem}
+figure svg{max-height:7rem}
+strong{font-size:3.5rem;letter-spacing:-.04em;line-height:1.1;transform:translateY(calc(.5lh - .5cap - .3125rem))}
+nav{margin-top:var(--heading-gap);gap:.25rem;justify-content:space-between}
+button{font-size:1rem;gap:.5rem;width:auto;height:2.25rem;padding:0 .5rem 0 .875rem}
+button:after,button[aria-current=true]:after{width:1.25rem;height:1.25rem;font-size:.875rem}
+button:not([aria-current=true]):after{background:#ffffff24}
+a{font-size:.875rem;padding:.75rem 1.25rem;margin-top:1rem}
+@media(max-width:991px){
+ body{--page:2rem;--heading:2.5rem;--label:1.125rem;--label-gap:.75rem;--heading-gap:3.5rem;--pad:1.5rem;--radius:calc(.5rem / 1.02);--circle:2rem;--title:1.25rem;--small:.75rem}
+ small{line-height:1}
+ article{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+ b{font-size:.875rem}
+ strong{font-size:2rem}
+ figure div{padding:.5rem .25rem}
+ nav{justify-content:center;gap:.75rem}
+ button{font-size:0;gap:0;padding:0;width:2.5rem;height:2.5rem}
+ button:after,button[aria-current=true]:after{font-size:.875rem;width:1.5rem;height:1.5rem}
+}
+@media(max-width:767px){
+ body{--page:1rem;--heading:1.5rem;--label:.9375rem;--label-gap:.625rem;--heading-gap:2.5rem;--pad:1rem;--radius:.5rem;--circle:1.5rem;--title:1.125rem}
+ main{padding:1rem 0}
+ h1{font-weight:500;letter-spacing:-.015rem}
+ article{grid-template-columns:1fr}
+ section,.solo section{min-height:23.75rem}
+ b{font-size:.75rem}
+ h2{width:100%;font-weight:500}
+ p{max-width:100%;margin-top:.5rem;line-height:1.4}
+ section img,.solo img{width:100%;height:9rem;right:0;top:1.5rem;transform:none}
+ section{grid-template-rows:9.5rem auto 1fr}
+ aside{display:grid;grid-template-columns:1fr 42%;gap:.5rem;align-items:center}
+ figure{grid-area:1/2/3;margin:0}
+ figure div{font-size:.625rem}
+ .caption{line-height:1.4}
+ strong{font-size:1.75rem;transform:none}
+ nav{gap:.5rem}
+}
+
+/* Center visible artwork, accounting for transparent margins in the 1000 × 572 assets. */
+section img[src="branding-process-01.avif"]{--art-offset:7.168%}
+section img[src="product-design-process-wireframes.avif"]{--art-offset:5.245%}
+section img[src="product-design-process-ui-system.avif"]{--art-offset:4.196%}
+section img[src="branding-process-05.avif"]{--art-offset:9.878%}
+section img[src="product-design-process-ux-strategy.avif"]{--art-offset:2.185%}
+@media(min-width:768px){
+ article:not(.solo) section img,article.solo section img{
+  height:auto;aspect-ratio:1000/572;transform:translateY(calc(-50% - var(--art-offset,0%)))
+ }
+}
+
+@media(min-width:992px){
+ nav button:not([aria-current=true])::after{content:none}
+ nav button:not([aria-current=true]){padding-inline:.875rem}
+}
+@media(max-width:991px){
+ nav button:not([aria-current=true])::after{content:"";width:.5rem;height:.5rem;background:#ffffff66}
+}
+@media(max-width:767px){
+ aside{grid-template-columns:1fr 40%}
+ .outcome{grid-column:1/-1}
+ figure{grid-area:1/2;max-height:6rem}
+ figure svg{max-height:6rem}
+}
