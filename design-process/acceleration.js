@@ -14,8 +14,5 @@ const acceleration = [
    <path d="M98 55H152" stroke="#7046ed" stroke-width="2" stroke-dasharray="4 6"/>
    <rect x="152" y="12" width="96" height="86" rx="14"/>
   </g>`)},
- {title:'2',copy:'Spacing and alignment checks',art:diagram(`
-  ${[31,79].map(y=>`<rect x="2" y="${y-12}" width="246" height="24" rx="12" fill="white"/>
-  <path d="M15 ${y}H235" stroke="#7046ed" stroke-width="3"/>
-  <circle cx="235" cy="${y}" r="7" fill="#7046ed"/>`).join('')}`)}
+ {title:'Ready to launch?',copy:'',art:'<span>AI flags spacing and alignment issues before launch.</span>'}
 ]
