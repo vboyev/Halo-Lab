@@ -14,5 +14,5 @@ const acceleration = [
    <path d="M98 55H152" stroke="#7046ed" stroke-width="2" stroke-dasharray="4 6"/>
    <rect x="152" y="12" width="96" height="86" rx="14"/>
   </g>`)},
- {title:"Have something in mind? Let's discuss.",copy:'',art:'<span>AI can miss details. Our specialists review every decision and ensure the final result meets our standards.</span>'}
+ {title:"Have something in mind? Let's discuss.",copy:'',art:'<span>AI can miss what matters. Our specialists ensure every detail meets our standards.</span>'}
 ]
