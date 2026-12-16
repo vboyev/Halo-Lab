@@ -79,8 +79,7 @@ section img[src="product-design-process-ux-strategy.avif"]{--art-offset:2.185%}
 }
 
 @media(min-width:992px){
- nav button:not([aria-current=true])::after{content:none}
- nav button:not([aria-current=true]){padding-inline:.875rem}
+ nav button:not([aria-current=true])::after{visibility:hidden}
 }
 @media(max-width:991px){
  nav button:not([aria-current=true])::after{content:"";width:.5rem;height:.5rem;background:#ffffff66}
@@ -90,4 +89,11 @@ section img[src="product-design-process-ux-strategy.avif"]{--art-offset:2.185%}
  .outcome{grid-column:1/-1}
  figure{grid-area:1/2;max-height:6rem}
  figure svg{max-height:6rem}
+}
+.copies{display:grid;width:100%;align-items:center;min-width:0}
+.copy{grid-area:1/1}
+figure{height:7rem;align-content:center}
+@media(max-width:767px){
+ figure{height:6rem}
+ figure div{line-height:1.2}
 }

@@ -65,15 +65,35 @@ steps.forEach(([name],n)=>{
  button.onclick=()=>show(n)
  nav.append(button)
 })
+// Keep both panels mounted. Overlapping layers reserve the tallest step.
+card.innerHTML=`<section><b></b><div class="copies"></div><footer><span></span></footer></section>
+ <aside><label><i><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path fill="#6036dd" d="M14 1 3 14h8l-1 9 11-14h-8z"/></svg></i>AI Acceleration</label><figure></figure><div class="outcome"><div class="caption"></div><strong></strong></div></aside>`
+const panel=card.querySelector('section')
+const layers=steps.map(([title,description,phase,image],n)=>{
+ const img=new Image()
+ img.alt=''
+ img.src=image.split('/').pop()
+ img.style.visibility='hidden'
+ panel.append(img)
+ const copy=document.createElement('div')
+ copy.className='copy'
+ copy.innerHTML=`<h2>${title}</h2><p>${description}</p>${n===4?'<a href="https://www.halo-lab.com/contacts">Book a Call</a>':''}`
+ panel.querySelector('.copies').append(copy)
+ return {img,copy}
+})
 function show(n){
  if(!steps[n])return
- const direction=Math.sign(n-current)
  current=n
- const [title,description,phase,image]=steps[n]
+ layers.forEach(({img,copy},i)=>{
+  img.style.visibility=copy.style.visibility=i===n?'visible':'hidden'
+  nav.children[i].setAttribute('aria-current',i===n)
+ })
  const ai=acceleration[n]
- card.innerHTML=`<section><b>${n+1}</b><img alt="" src="${image.split('/').pop()}"><div class="copy"><h2>${title}</h2><p>${description}</p>${n===4?'<a href="https://www.halo-lab.com/contacts">Book a Call</a>':''}</div><footer><span>${phase}</span></footer></section><aside><label><i><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path fill="#6036dd" d="M14 1 3 14h8l-1 9 11-14h-8z"/></svg></i>AI Acceleration</label><figure>${ai.art}</figure><div class="outcome"><div class="caption">${ai.copy}</div><strong>${ai.title}</strong></div></aside>`
- Array.from(nav.children).forEach((button,i)=>button.setAttribute('aria-current',i===n))
- if(direction&&!matchMedia('(prefers-reduced-motion: reduce)').matches)card.animate([{opacity:0,transform:'translateY('+direction*34+'px)'},{opacity:1,transform:'none'}],{duration:420,easing:'cubic-bezier(.2,.75,.25,1)'})
+ panel.querySelector('b').textContent=n+1
+ panel.querySelector('footer span').textContent=steps[n][2]
+ card.querySelector('figure').innerHTML=ai.art
+ card.querySelector('.caption').textContent=ai.copy
+ card.querySelector('strong').textContent=ai.title
 }
 show(0)
 let last=-Infinity,total=0,locked=false
