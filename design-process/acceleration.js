@@ -14,5 +14,5 @@ const acceleration = [
    <path d="M98 55H152" stroke="#7046ed" stroke-width="2" stroke-dasharray="4 6"/>
    <rect x="152" y="12" width="96" height="86" rx="14"/>
   </g>`)},
- {title:"Have something in mind? Let's discuss.",copy:'',art:'<span>AI can miss subtle design flaws. A designer checks every flow and signs off on the final build.</span>'}
+ {title:"Have something in mind? Let's discuss.",copy:'',art:'<span>AI can’t replace a designer’s trained eye or the taste that comes with years of practice.</span>'}
 ]

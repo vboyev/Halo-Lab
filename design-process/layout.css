@@ -102,9 +102,11 @@ figure{height:7rem;align-content:center}
 label svg+svg,.launch label svg:first-child,.launch .caption{display:none}
 .launch label svg+svg{display:block}
 .launch strong{font-size:1.625rem;letter-spacing:-.03em;line-height:1.12;transform:none;font-weight:500;text-wrap:balance}
-.launch figure{font-size:var(--small);line-height:1.5;color:#50506a;height:auto;max-height:none}
+.launch label{font-size:1rem}
+.launch figure{font-size:1.125rem;line-height:1.35;letter-spacing:-.02em;color:#252546;height:auto;max-height:none}
 .launch .outcome a{font-size:.75rem;letter-spacing:.04em;font-weight:500}
 @media(max-width:991px){
+ .launch label,.launch figure{font-size:.875rem}
  .launch strong{font-size:1.25rem}
 }
 @media(max-width:767px){
